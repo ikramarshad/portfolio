@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ikram's Studio · Portfolio of Ikram Arshad</title>
+<meta name="claude:search" content="A developer portfolio built as a movie theater. Visitors tear a ticket to enter, scroll a film strip of project posters, and click a poster to watch a short animated trailer of each app. It ends with rolling film credits and a post-credits scene. Dark cinema look with red curtains, marquee lights and stick-figure animation.">
+<meta name="description" content="Ikram Arshad makes browser extensions that protect people, apps that talk over your own Wi-Fi, and stick-figure films. Step into the studio.">
+<meta name="theme-color" content="#0b0809">
+<meta property="og:title" content="Ikram's Studio · Now showing">
+<meta property="og:description" content="Security extensions, cross-platform apps and stick-figure films by Ikram Arshad.">
+<meta property="og:image" content="https://ikramarshad.github.io/portfolio/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Inter:wght@400;600;800&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#reel">Skip to the projects</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="stick" viewBox="0 0 120 220">
+      <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="60" cy="38" r="22"/>
+        <path class="face" d="M50 46q10 8 20 0"/>
+        <path class="body" d="M60 60v82"/>
+        <path class="arm arm-l" d="M60 88l-34 26"/>
+        <path class="arm arm-r" d="M60 88l34 26"/>
+        <path class="leg leg-l" d="M60 142l-22 62"/>
+        <path class="leg leg-r" d="M60 142l22 62"/>
+      </g>
+      <circle cx="52" cy="35" r="2.6" fill="currentColor"/>
+      <circle cx="68" cy="35" r="2.6" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="projector-light" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+
+<!-- ============ ACT 1: THE ENTRANCE ============ -->
+<header class="lobby" id="lobby">
+  <div class="spot" aria-hidden="true"></div>
+  <div class="curtain curtain-l" aria-hidden="true"></div>
+  <div class="curtain curtain-r" aria-hidden="true"></div>
+  <div class="valance" aria-hidden="true"></div>
+
+  <div class="marquee">
+    <div class="bulbs" aria-hidden="true"></div>
+    <p class="marquee-sub">The portfolio of Ikram Arshad</p>
+    <h1>Ikram's Studio</h1>
+    <p class="marquee-sub">Now showing · Code &amp; comedy</p>
+  </div>
+
+  <div class="ticket-wrap">
+    <div class="ticket" id="ticket">
+      <div class="t-main">
+        <div class="t-kicker">★ Admit one ★ Screen 1</div>
+        <div class="t-title">Opening night</div>
+        <dl class="t-row">
+          <div><dt>Row</dt><dd>A</dd></div>
+          <div><dt>Seat</dt><dd>01</dd></div>
+          <div><dt>Price</dt><dd>Free</dd></div>
+          <div><dt>Runtime</dt><dd>~2 min</dd></div>
+        </dl>
+      </div>
+      <button class="t-stub" id="stub" type="button" aria-label="Tear the ticket and enter the studio">
+        <span>Tear here</span>
+      </button>
+    </div>
+    <p class="tear-hint" aria-hidden="true">drag or click to tear ↓</p>
+  </div>
+
+  <div class="host host-lobby" aria-hidden="true">
+    <svg class="stickman wave"><use href="#stick"/></svg>
+    <div class="bubble">Hi! I'm Ikram 👋</div>
+  </div>
+
+  <p class="lobby-hint">No menus. No navbar. Just tear the ticket.</p>
+</header>
+
+<main>
+<!-- ============ ACT 2: NOW SHOWING ============ -->
+<section class="reel" id="reel" aria-labelledby="reel-title">
+  <div class="reel-stage">
+    <div class="beam" aria-hidden="true"></div>
+    <div class="projector" aria-hidden="true"><span class="spool s1"></span><span class="spool s2"></span></div>
+
+    <div class="reel-head">
+      <h2 id="reel-title">Now showing</h2>
+      <p class="reel-sub">Scroll to roll the reel →</p>
+    </div>
+    <div class="hud" aria-hidden="true">Reel<b id="hud-count">01 / 05</b><span id="hud-time">00:00:00:00</span></div>
+
+    <div class="strip-track">
+      <ol class="strip" id="strip">
+        <li>
+          <button class="poster p-siteguard" data-trailer="siteguard" data-quip="This one blocked 3 crypto miners today!">
+            <span class="genre">Security thriller · Chrome</span>
+            <span class="poster-icon" aria-hidden="true">🛡️</span>
+            <span class="play" aria-hidden="true"></span>
+            <span class="poster-title">Site<br>Guard</span>
+            <span class="tagline">Crypto miners. Keyloggers. Password thieves. One extension stands in their way.</span>
+            <span class="rating">Rated S · Safe</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster p-clickguard" data-trailer="clickguard" data-quip="That “Download” button? It lied.">
+            <span class="genre">Mystery · Chrome</span>
+            <span class="poster-icon" aria-hidden="true">🖱️</span>
+            <span class="play" aria-hidden="true"></span>
+            <span class="poster-title">Click<br>Guard</span>
+            <span class="tagline">The link said “Download”. It went somewhere else.</span>
+            <span class="rating">PG · Protects Grandma</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster p-apilogger" data-trailer="apilogger" data-quip="Every request. On tape. Even the shy ones.">
+            <span class="genre">Documentary · DevTools</span>
+            <span class="poster-icon" aria-hidden="true">📡</span>
+            <span class="play" aria-hidden="true"></span>
+            <span class="poster-title">API Call<br>Logger</span>
+            <span class="tagline">Every fetch, XHR, GraphQL and WebSocket call, caught on tape.</span>
+            <span class="rating">Unrated · Uncut</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster p-nearbynest" data-trailer="nearbynest" data-quip="Phone to PC. No cloud. No cables. No drama.">
+            <span class="genre">Buddy adventure · Android + Windows</span>
+            <span class="poster-icon" aria-hidden="true">🪺</span>
+            <span class="play" aria-hidden="true"></span>
+            <span class="poster-title">Nearby<br>Nest</span>
+            <span class="tagline">A phone and a PC. One Wi-Fi. No cloud.</span>
+            <span class="rating">v1.0.0 · Now playing</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster p-apnakhata" data-trailer="apnakhata" data-quip="Who owes whom? Finally settled.">
+            <span class="genre">Family drama · Android</span>
+            <span class="poster-icon" aria-hidden="true">📒</span>
+            <span class="play" aria-hidden="true"></span>
+            <span class="poster-title">Apna<br>Khata</span>
+            <span class="tagline">Expenses and udhaar, kept on your phone. Who owes whom, finally settled.</span>
+            <span class="rating">Coming soon · Play Store</span>
+          </button>
+        </li>
+      </ol>
+    </div>
+
+    <div class="host host-reel" id="host-reel" aria-hidden="true">
+      <div class="bubble" id="quip">Pick a film. Any film.</div>
+      <svg class="stickman"><use href="#stick"/></svg>
+    </div>
+
+    <div class="seats" aria-hidden="true"></div>
+    <p class="scroll-cue" aria-hidden="true">scroll ⟶ the film keeps rolling</p>
+  </div>
+</section>
+
+<!-- ============ ACT 3: BEHIND THE SCENES ============ -->
+<section class="bts" id="bts" aria-labelledby="bts-title">
+  <div class="bts-inner">
+    <div class="tv">
+      <div class="tv-screen">
+        <img src="assets/latest-reel.gif" width="300" height="300" loading="lazy"
+             alt="A clip from a stick-figure short: a cave developer argues with his AI helper by the fire">
+      </div>
+      <div class="tv-label">Latest reel · 60s</div>
+    </div>
+    <div class="bts-copy">
+      <p class="eyebrow">Behind the scenes</p>
+      <h2 id="bts-title">I also make films.<br>With code.</h2>
+      <p>Stick-figure comedies, reels and history documentaries, animated with three.js and HyperFrames instead of a camera. The latest one, <em>Developer and Claude, 3am</em>, is a 60-second cave-man comedy about arguing with your own tools.</p>
+      <ul class="clapper-list">
+        <li><b>Shorts</b> stick-figure comedy, made in code</li>
+        <li><b>Docs</b> history documentaries, told for reels</li>
+        <li><b>Tools</b> three.js · HyperFrames · Playwright</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACT 4: END CREDITS ============ -->
+<section class="credits" id="credits" aria-labelledby="credits-title">
+  <div class="credits-window">
+    <div class="credits-roll">
+      <p class="role">A film by</p>
+      <h2 class="name big" id="credits-title">Ikram Arshad</h2>
+
+      <p class="role">Starring</p>
+      <p class="list">Kotlin · Jetpack Compose · C# · .NET 8 · WPF<br>JavaScript · Chrome Extensions (Manifest V3)</p>
+
+      <p class="role">Supporting cast</p>
+      <p class="list">TLS · SRP pairing · SHA-256 · mDNS<br>DevTools panels · GitHub Actions</p>
+
+      <p class="role">Stunt coordinator</p>
+      <p class="name">Playwright</p>
+
+      <p class="role">Special effects</p>
+      <p class="list">three.js · HyperFrames · SVG<br>(No stick figures were harmed)</p>
+
+      <p class="role">Filmed on location at</p>
+      <p class="list">Your own Wi-Fi · Your browser · 3am</p>
+
+      <p class="role">Catering</p>
+      <p class="list">Chai. A lot of chai.</p>
+
+      <p class="role">Thank you for watching</p>
+    </div>
+  </div>
+
+  <div class="box-office">
+    <a class="ticket-btn" href="https://github.com/ikramarshad" rel="noopener">🎟️ GitHub</a>
+    <a class="ticket-btn" href="https://github.com/ikramarshad/portfolio/issues/new?title=Hi%20Ikram!" rel="noopener">✉️ Say hi</a>
+    <a class="ticket-btn" href="https://github.com/ikramarshad?tab=repositories" rel="noopener">⭐ Star a project</a>
+  </div>
+  <p class="box-note">The box office is open. Say hi.</p>
+
+  <div class="host host-credits" aria-hidden="true">
+    <div class="bubble">Stay for the post-credits!</div>
+    <svg class="stickman wave"><use href="#stick"/></svg>
+  </div>
+</section>
+
+<!-- ============ POST-CREDITS ============ -->
+<section class="post-credits" aria-label="Post-credits scene">
+  <div class="sweeper" aria-hidden="true">
+    <svg class="stickman sweep"><use href="#stick"/></svg>
+    <span class="broom"></span>
+    <span class="popcorn">🍿</span>
+  </div>
+  <p class="post-line">You stayed. Respect.</p>
+  <p class="post-sub">The real portfolio was the bugs we fixed along the way.</p>
+  <p class="copyright">© 2026 Ikram Arshad (Schatz) · MIT licensed · <a href="https://github.com/ikramarshad/portfolio">Source</a></p>
+</section>
+</main>
+
+<!-- ============ TRAILER SCREEN ============ -->
+<dialog class="trailer" id="trailer" aria-labelledby="trailer-title">
+  <div class="screen" id="screen"></div>
+  <div class="timeline" aria-hidden="true"><span id="timeline-bar"></span></div>
+  <div class="trailer-foot">
+    <h2 id="trailer-title">Trailer</h2>
+    <div class="trailer-links" id="trailer-links"></div>
+    <div class="trailer-ctrl">
+      <button type="button" id="replay" class="ghost">↻ Replay</button>
+      <button type="button" id="close-trailer" class="ghost">✕ Back to the reel</button>
+    </div>
+  </div>
+</dialog>
+
+<button class="calm-toggle" type="button" aria-pressed="false" title="Turn animations down">
+  <span class="bulb" aria-hidden="true"></span><span class="label">Calm mode</span>
+</button>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
