@@ -138,6 +138,7 @@ body.entered .spot{opacity:.35}
 .p-apilogger{background:linear-gradient(170deg,#5a2508,#200c04);color:#ffe9d8}
 .p-nearbynest{background:linear-gradient(170deg,#1b2b4a,#0a1020);color:#dfe8ff}
 .p-apnakhata{background:linear-gradient(170deg,#14532d,#06210f);color:#e2ffe9}
+.p-framepro{background:linear-gradient(170deg,#0b3b24,#1b0d05);color:#f3e2b3}
 
 .host-reel{left:50%;bottom:6vh;width:96px;height:176px;margin-left:-48px;z-index:6;transition:transform .2s}
 .host-reel.flip .stickman{transform:scaleX(-1)}
@@ -287,6 +288,19 @@ body.entered .spot{opacity:.35}
 .nn-prog.on .fill{width:100%}
 .verified{margin-top:.8em;color:#7fffd4;font-weight:800;opacity:0;transition:.5s}
 .verified.on{opacity:1}
+/* frame pro */
+.fp{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0,#0f5132,#04140a 70%);display:flex;align-items:center;justify-content:center;gap:5%}
+.fp-board{display:grid;grid-template-columns:1fr 1fr;gap:.7em;width:38%}
+.fp-t{border:.35em solid #5a3a1e;border-radius:.6em;background:radial-gradient(circle at 50% 40%,#16804f,#0c5233);color:#eaf3ec;padding:.6em .7em;opacity:.35;transition:.4s}
+.fp-t.vip{background:radial-gradient(circle at 50% 40%,#2d4fb5,#16296a)}
+.fp-t.on{opacity:1}.fp-t small{display:block;opacity:.75;font-size:.75em}
+.fp-t b{display:block;font:700 1.5em ui-monospace,monospace;margin-top:.3em}
+.fp-bill{position:absolute;left:44%;bottom:12%;background:#fffdf3;color:#1b1206;border-radius:.6em;padding:.7em 1em;box-shadow:0 1em 2em -1em #000;opacity:0;transform:translateY(1em) rotate(-3deg);transition:.5s}
+.fp-bill.on{opacity:1;transform:rotate(-3deg)}
+.fp-bill small{display:block;opacity:.7}.fp-bill b{display:block;font-size:1.6em}.fp-bill span{color:#14803d;font-weight:700}
+.fp-side{color:#f3e2b3;max-width:34%}
+.fp-side h3{font-family:var(--display);font-weight:400;font-size:2.4em;letter-spacing:.05em;line-height:1}
+@media (max-width:700px){.fp{flex-direction:column;gap:3%;padding-top:4%}.fp-board{width:80%}.fp-side{max-width:88%;text-align:center;font-size:.75em}.fp-side p{display:none}.fp-bill{left:auto;right:6%;bottom:6%}}
 /* apna khata */
 .ak{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0,#1a4d2e,#04140a 70%);display:flex;align-items:center;justify-content:center;gap:6%}
 .ak-phone{width:26%;aspect-ratio:9/17;background:#f6f3ea;color:#1a2a1a;border:.4em solid #2a3a2e;border-radius:1.6em;overflow:hidden;font-size:.85em;position:relative}

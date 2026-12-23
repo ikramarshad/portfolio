@@ -299,7 +299,10 @@
     },
     apnakhata: {
       title: 'Apna Khata · Official trailer',
-      links: [['Visit the app page', 'https://ikramarshad.github.io/', true]],
+      links: [
+        ['Visit the app page', 'https://ikramarshad.github.io/apna-khata/', true],
+        ['Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata'],
+      ],
       duration: 8500,
       build(s) {
         const rows = [
@@ -335,6 +338,38 @@
         steps.push([6400, (k) => { const l = $$('span', k.langs); l[1].classList.remove('on'); l[2].classList.add('on'); }]);
         steps.push([7000, null, 'Apna Khata. Stays on your phone. No account. No server.']);
         return steps;
+      },
+    },
+    framepro: {
+      title: 'Frame Pro · Official trailer',
+      links: [
+        ['Visit the app page', 'https://ikramarshad.github.io/frame-pro/', true],
+        ['Watch the guide', 'https://youtu.be/bbHNT2aQ08Y'],
+      ],
+      duration: 8500,
+      build(s) {
+        const tables = [['Table 1', 'per minute'], ['Table 2', 'per game'], ['VIP 3', 'peak rate'], ['Table 4', 'loser pays']];
+        s.append(h(`<div class="sc fp">
+          <div class="fp-board">
+            ${tables.map((t, i) => `<div class="fp-t${i === 2 ? ' vip' : ''}" data-row><span>${t[0]}</span><small>${t[1]}</small><b>00:00</b></div>`).join('')}
+          </div>
+          <div class="fp-bill" data-k="bill"><small>Bill · Table 4 · Bilal lost</small><b>Rs 720</b><span>Paid · cash ✓</span></div>
+          <div class="fp-side"><h3>One counter. Every table.</h3><p>Timers, bills, udhaar, staff, salaries and memberships for snooker clubs.</p></div>
+        </div>`));
+        const clocks = (k) => k.rows.forEach((t, i) => {
+          const b = $('b', t); let sec = [2530, 0, 1933, 1127][i];
+          t.classList.add('on');
+          if (i === 1) return;
+          const tick = () => { if (!current) return; sec++; b.textContent = String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0'); setTimeout(tick, 120); };
+          tick();
+        });
+        return [
+          [0, null, 'Saturday night. Every table is busy.'],
+          [700, clocks, 'Frame Pro times every frame.'],
+          [3200, null, 'Per minute, per game, peak rates. Loser pays.'],
+          [5000, (k) => on(k.bill), 'The bill is ready before the balls are racked.'],
+          [7000, null, 'Frame Pro. Snooker club software. In testing.'],
+        ];
       },
     },
   };
