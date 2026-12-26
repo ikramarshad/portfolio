@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ikram Arshad · Stories</title>
+<meta name="description" content="Ikram Arshad's projects as stories: Starden, Video Editor, Linux Doctor, Agent Skills, apps and browser extensions.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ikramarshad.github.io/portfolio/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('ikram-stories-theme'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="stories.css?v=2026-12-26">
+</head>
+<body>
+<div class="app">
+
+  <header class="appbar">
+    <span class="handle">ikramarshad</span>
+    <button class="icon-btn" id="theme" type="button" aria-label="Switch light and dark mode"><span class="to-dark">☾</span><span class="to-light">☀</span></button>
+  </header>
+
+  <!-- ===== Profile ===== -->
+  <section class="profile">
+    <button class="avatar ring" type="button" data-story="starden" aria-label="Watch all stories from the start">
+      <img src="../assets/favicon.svg" width="80" height="80" alt="">
+    </button>
+    <div class="stats">
+      <div><b>3</b><span>main apps</span></div>
+      <div><b>11</b><span>projects</span></div>
+      <div><b>0</b><span>trackers</span></div>
+    </div>
+  </section>
+  <div class="bio">
+    <h1>Ikram Arshad</h1>
+    <p>I build private, offline apps 🔒<br>Encrypted vault · subtitle editor · offline Linux help<br>Bahrain 🇧🇭 · Runs on chai ☕</p>
+    <div class="bio-btns">
+      <a class="btn primary" href="https://github.com/sponsors/ikramarshad">💖 Sponsor</a>
+      <a class="btn" href="https://github.com/ikramarshad/portfolio/issues/new?title=Hi%20Ikram!">Say hi</a>
+      <a class="btn" href="https://github.com/ikramarshad">GitHub</a>
+    </div>
+  </div>
+
+  <!-- ===== Story bubbles ===== -->
+  <nav class="bubbles" aria-label="Stories">
+    <button type="button" data-story="starden"><span class="ring"><img src="/starden/assets/logo.svg" alt=""></span>Starden</button>
+    <button type="button" data-story="video"><span class="ring"><img src="../assets/os/video-editor-icon.png" alt=""></span>Video Editor</button>
+    <button type="button" data-story="ldoc"><span class="ring"><i style="background:#1e1e2e">🩺</i></span>Linux Doctor</button>
+    <button type="button" data-story="skills"><span class="ring"><i style="background:#7c2d12">🪤</i></span>Skills</button>
+    <button type="button" data-story="apps"><span class="ring"><i style="background:#0f766e">📒</i></span>Apps</button>
+    <button type="button" data-story="ext"><span class="ring small"><i style="background:#334155">🛡️</i></span>Extensions</button>
+    <button type="button" data-story="sponsor"><span class="ring"><i style="background:#db61a2">💖</i></span>Sponsor</button>
+  </nav>
+
+  <!-- ===== Feed ===== -->
+  <main class="feed">
+
+    <article class="post">
+      <header><img class="pfp" src="/starden/assets/logo.svg" alt=""><div><b>Starden</b><small>Android · Windows · Linux</small></div><span class="tag">Main app</span></header>
+      <button class="media" type="button" data-story="starden" aria-label="Watch the Starden story">
+        <img src="/starden/assets/shot-1.webp" width="540" height="960" loading="lazy" alt="Starden on Android: an open vault">
+      </button>
+      <div class="body">
+        <p><b>Starden</b> keeps photos, videos and files in one encrypted file. Up to three passwords, typed on its own keyboard. No internet permission, no account.</p>
+        <ul class="status"><li class="live">Linux: free, out now</li><li>Android: closed testing on Google Play</li><li>Windows: in review at the Microsoft Store</li></ul>
+        <p class="acts"><a class="btn primary" href="/starden/">Visit the page</a><a class="btn" href="https://github.com/ikramarshad/starden-linux#which-download">Free for Linux</a></p>
+      </div>
+    </article>
+
+    <article class="post">
+      <header><img class="pfp" src="../assets/os/video-editor-icon.png" alt=""><div><b>Video Editor</b><small>Windows · free</small></div><span class="tag">Main app</span></header>
+      <button class="media square" type="button" data-story="video" aria-label="Watch the Video Editor story">
+        <img src="../assets/news/video-editor.jpg" width="600" height="597" loading="lazy" alt="A reel frame with the caption CAN DO BOTH lit word by word">
+      </button>
+      <div class="body">
+        <p><b>Video Editor</b> turns speech into subtitles in 100 languages, Roman Urdu included, lights reel captions word by word and turns loud music down. All offline.</p>
+        <p class="acts"><a class="btn primary" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a><a class="btn" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a></p>
+      </div>
+    </article>
+
+    <article class="post">
+      <header><span class="pfp emo" style="background:#1e1e2e">🩺</span><div><b>Linux Doctor</b><small>Terminal · 27 distros</small></div><span class="tag">Main app</span></header>
+      <button class="media square dark" type="button" data-story="ldoc" aria-label="Watch the Linux Doctor story">
+        <img src="../assets/os/linux-doctor.jpg" width="900" height="842" loading="lazy" alt="Linux Doctor answering three questions in a terminal">
+      </button>
+      <div class="body">
+        <p><b>Linux Doctor</b> (ldoc): paste an error, get the reason and the fix. No internet, no AI model, no account.</p>
+        <p class="acts"><a class="btn primary" href="https://github.com/ikramarshad/linux_doctor">Get it on GitHub</a></p>
+      </div>
+    </article>
+
+    <h2 class="section">More projects</h2>
+    <div class="grid">
+      <a class="tile" href="https://github.com/ikramarshad/codeshield"><i style="background:#7c2d12">🪤</i><b>codeshield</b><small>Agent Skill: traps for scrapers</small></a>
+      <a class="tile" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html"><i style="background:#14532d">🌳</i><b>Code Tree Explorer</b><small>Agent Skill: code as a tree</small></a>
+      <a class="tile" href="/apna-khata/"><i style="background:#0f766e">📒</i><b>Apna Khata</b><small>Money book, Android</small></a>
+      <a class="tile" href="/nearby-nest/"><i style="background:#1d4ed8">🪺</i><b>Nearby Nest</b><small>Wi-Fi file share</small></a>
+      <a class="tile" href="/frame-pro/"><i style="background:#166534">🎱</i><b>Frame Pro</b><small>Snooker club software</small></a>
+      <a class="tile mini" href="https://github.com/ikramarshad/site-guard"><i style="background:#0f3d3a">🛡️</i><b>Site Guard</b><small>Chrome extension</small></a>
+      <a class="tile mini" href="https://github.com/ikramarshad/click-guard"><i style="background:#3b1d5e">🖱️</i><b>Click Guard</b><small>Chrome extension</small></a>
+      <a class="tile mini" href="https://github.com/ikramarshad/api-call-logger"><i style="background:#5a2508">📡</i><b>API Call Logger</b><small>Chrome extension</small></a>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p><b>App pages</b> <a href="/starden/">Starden</a> · <a href="/apna-khata/">Apna Khata</a> · <a href="/nearby-nest/">Nearby Nest</a> · <a href="/frame-pro/">Frame Pro</a></p>
+    <p><b>Privacy</b> <a href="/starden/privacy.html">Starden</a> · <a href="/privacy.html">Apna Khata</a> · <a href="/nearby-nest/privacy.html">Nearby Nest</a></p>
+    <p><a href="mailto:cybertech432@gmail.com">cybertech432@gmail.com</a> · <a href="../">Newspaper edition</a></p>
+  </footer>
+</div>
+
+<!-- ===== Story viewer ===== -->
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-label="Story">
+  <div class="frame" id="frame">
+    <div class="bars" id="bars"></div>
+    <div class="who"><span class="who-pic" id="whoPic"></span><b id="whoName"></b><small id="whoSub"></small>
+      <button class="x" id="close" type="button" aria-label="Close story">×</button></div>
+    <div class="slide" id="slide"></div>
+    <button class="tap prev" id="prev" type="button" aria-label="Previous"></button>
+    <button class="tap next" id="next" type="button" aria-label="Next"></button>
+    <div class="cta" id="cta"></div>
+  </div>
+</div>
+
+<script src="stories.js?v=2026-12-26"></script>
+</body>
+</html>
