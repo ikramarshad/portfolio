@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ikram Arshad · Transit map of projects</title>
+<meta name="description" content="Ikram Arshad's projects as a transit map: Starden, Video Editor and Linux Doctor are the main lines; apps, Agent Skills and browser extensions are the smaller lines.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ikramarshad.github.io/portfolio/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('ikram-metro-theme'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="metro.css?v=2026-12-26">
+</head>
+<body>
+
+<header class="top">
+  <div class="intro">
+    <p class="eyebrow">Ikram Arshad · Transit map</p>
+    <h1>Every project is a line.<br>Pick where to go.</h1>
+    <p class="lede">The thick lines are the main projects. Thinner lines carry the apps, the Agent Skills and the small browser extensions. <span class="tap">Tap a small station for its ticket.</span></p>
+  </div>
+  <nav class="links" aria-label="Links">
+    <a class="pill sponsor" href="https://github.com/sponsors/ikramarshad">💖 Sponsor</a>
+    <a class="pill" href="https://github.com/ikramarshad/portfolio/issues/new?title=Hi%20Ikram!">Say hi</a>
+    <a class="pill" href="../">Newspaper</a>
+    <button class="pill theme" id="theme" type="button" aria-label="Switch light and dark mode"><span class="to-dark">☾ Night</span><span class="to-light">☀ Day</span></button>
+  </nav>
+</header>
+
+<!-- ================= Big map (tablets and computers) ================= -->
+<div class="map-wrap" id="mapWrap">
+  <div class="map" id="map">
+    <svg class="tracks" viewBox="0 0 1440 860" aria-hidden="true">
+      <!-- Apps (teal) -->
+      <path id="l-apps" class="ln" style="--c:var(--teal)" stroke-width="9" d="M140 450 Q200 690 430 730 H860"/>
+      <!-- Skills (orange) -->
+      <path id="l-skills" class="ln" style="--c:var(--orange)" stroke-width="9" d="M420 450 Q470 300 610 300 H800"/>
+      <!-- Starden (blue) -->
+      <path id="l-starden" class="ln" style="--c:var(--blue)" stroke-width="16" d="M140 455 H420 Q460 455 480 415 L560 250 Q580 210 620 210 H900"/>
+      <!-- Video Editor (purple) -->
+      <path id="l-video" class="ln" style="--c:var(--purple)" stroke-width="16" d="M140 465 H420 Q460 465 490 505 L560 595 Q590 625 630 625 H930"/>
+      <!-- Linux Doctor (green) -->
+      <path id="l-ldoc" class="ln" style="--c:var(--green)" stroke-width="16" d="M140 445 H700 Q740 445 760 415 L800 365 H1180"/>
+      <!-- Extensions (grey) -->
+      <path id="l-ext" class="ln" style="--c:var(--grey)" stroke-width="6" d="M700 445 Q720 505 760 515 H1140"/>
+
+      <!-- Trains -->
+      <g class="trains">
+        <circle r="7" fill="var(--paper)" stroke="var(--blue)" stroke-width="4"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#l-starden"/></animateMotion></circle>
+        <circle r="7" fill="var(--paper)" stroke="var(--purple)" stroke-width="4"><animateMotion dur="8s" begin="-1.5s" repeatCount="indefinite"><mpath href="#l-video"/></animateMotion></circle>
+        <circle r="7" fill="var(--paper)" stroke="var(--green)" stroke-width="4"><animateMotion dur="9s" begin="-3s" repeatCount="indefinite"><mpath href="#l-ldoc"/></animateMotion></circle>
+        <circle r="5" fill="var(--paper)" stroke="var(--teal)" stroke-width="3"><animateMotion dur="10s" begin="-2s" repeatCount="indefinite"><mpath href="#l-apps"/></animateMotion></circle>
+        <circle r="5" fill="var(--paper)" stroke="var(--orange)" stroke-width="3"><animateMotion dur="7s" begin="-4s" repeatCount="indefinite"><mpath href="#l-skills"/></animateMotion></circle>
+      </g>
+
+      <!-- Stations -->
+      <circle class="home" cx="140" cy="455" r="18"/>
+      <g class="term">
+        <circle cx="900" cy="210" r="16" style="--c:var(--blue)"/>
+        <circle cx="930" cy="625" r="16" style="--c:var(--purple)"/>
+        <circle cx="1180" cy="365" r="16" style="--c:var(--green)"/>
+      </g>
+      <g class="stop">
+        <circle cx="560" cy="250" r="8"/><circle cx="740" cy="210" r="8"/>
+        <circle cx="560" cy="595" r="8"/><circle cx="760" cy="625" r="8"/>
+        <circle cx="800" cy="365" r="8"/><circle cx="990" cy="365" r="8"/>
+      </g>
+      <g class="small" style="--c:var(--orange)"><circle cx="660" cy="300" r="8"/><circle cx="800" cy="300" r="8"/></g>
+      <g class="small" style="--c:var(--teal)"><circle cx="560" cy="730" r="8"/><circle cx="710" cy="730" r="8"/><circle cx="860" cy="730" r="8"/></g>
+      <g class="small" style="--c:var(--grey)"><circle cx="840" cy="515" r="7"/><circle cx="960" cy="515" r="7"/><circle cx="1080" cy="515" r="7"/></g>
+    </svg>
+
+    <div class="you" style="left:96px;top:410px">You are here</div>
+
+    <!-- Stop labels on the main lines -->
+    <span class="lbl" style="left:500px;top:256px">Android</span>
+    <span class="lbl" style="left:700px;top:170px">Windows</span>
+    <span class="lbl" style="left:488px;top:606px">100 languages</span>
+    <span class="lbl" style="left:716px;top:640px">Reel captions</span>
+    <span class="lbl" style="left:812px;top:326px">27 distros</span>
+    <span class="lbl" style="left:958px;top:380px">Offline</span>
+
+    <!-- Small stations: buttons that open a ticket -->
+    <button class="st" type="button" data-t="codeshield" style="left:620px;top:260px;--c:var(--orange)">codeshield</button>
+    <button class="st" type="button" data-t="codetree" style="left:760px;top:260px;--c:var(--orange)">Code Tree Explorer</button>
+    <button class="st" type="button" data-t="apnakhata" style="left:510px;top:748px;--c:var(--teal)">Apna Khata</button>
+    <button class="st" type="button" data-t="nearbynest" style="left:656px;top:748px;--c:var(--teal)">Nearby Nest</button>
+    <button class="st" type="button" data-t="framepro" style="left:812px;top:748px;--c:var(--teal)">Frame Pro</button>
+    <button class="st" type="button" data-t="siteguard" style="left:798px;top:532px;--c:var(--grey)">Site Guard</button>
+    <button class="st" type="button" data-t="clickguard" style="left:918px;top:532px;--c:var(--grey)">Click Guard</button>
+    <button class="st" type="button" data-t="apilogger" style="left:1040px;top:532px;--c:var(--grey)">API Logger</button>
+
+    <!-- Terminus cards for the main projects -->
+    <article class="card" style="--c:var(--blue);left:930px;top:20px;width:400px">
+      <p class="k">Blue line · terminus</p>
+      <div class="row"><img src="/starden/assets/logo.svg" width="40" height="40" alt=""><h2>Starden</h2></div>
+      <p>Photos, videos and files in one encrypted file. Up to three passwords on its own keyboard. No internet permission, no account.</p>
+      <ul class="status"><li class="live">Linux: free, out now</li><li>Android: closed testing on Google Play</li><li>Windows: in review at the Microsoft Store</li></ul>
+      <p class="acts"><a class="b" href="/starden/">Visit</a><a class="b dark" href="https://github.com/ikramarshad/starden-linux#which-download">Free for Linux</a></p>
+    </article>
+    <article class="card" style="--c:var(--green);left:1215px;top:360px;width:205px">
+      <p class="k">Green line · terminus</p>
+      <h2>Linux Doctor</h2>
+      <p>Paste an error, get the reason and the fix. 27 distros, no internet, no AI model.</p>
+      <p class="acts"><a class="b" href="https://github.com/ikramarshad/linux_doctor">GitHub</a></p>
+    </article>
+    <article class="card" style="--c:var(--purple);left:960px;top:700px;width:300px">
+      <p class="k">Purple line · terminus</p>
+      <h2>Video Editor</h2>
+      <p>Subtitles from speech in 100 languages, word-by-word reel captions, quieter music. Offline, free for Windows.</p>
+      <p class="acts"><a class="b" href="https://github.com/ikramarshad/video_editor/releases/latest">Download</a><a class="t" href="https://youtu.be/bbHNT2aQ08Y">Guide</a><a class="t" href="https://github.com/ikramarshad/video_editor">Source</a></p>
+    </article>
+
+    <div class="legend">
+      <b>Lines</b>
+      <span><i style="background:var(--blue)"></i>Starden</span>
+      <span><i style="background:var(--purple)"></i>Video Editor</span>
+      <span><i style="background:var(--green)"></i>Linux Doctor</span>
+      <span><i class="thin" style="background:var(--orange)"></i>Agent Skills</span>
+      <span><i class="thin" style="background:var(--teal)"></i>Apps</span>
+      <span><i class="thinner" style="background:var(--grey)"></i>Small extensions</span>
+    </div>
+
+    <!-- Ticket that opens on a small station -->
+    <div class="ticket" id="ticket" hidden role="dialog" aria-labelledby="ticketTitle">
+      <button class="x" type="button" aria-label="Close">×</button>
+      <p class="k" id="ticketLine"></p>
+      <h3 id="ticketTitle"></h3>
+      <p id="ticketText"></p>
+      <p class="acts" id="ticketLinks"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= Route view (phones) ================= -->
+<main class="route" aria-label="Projects as a route">
+  <div class="you-row"><span class="dot home"></span><b>You are here</b></div>
+
+  <section class="ride" style="--c:var(--blue)">
+    <p class="k">Blue line</p>
+    <ol>
+      <li class="s">Android <small>closed testing</small></li>
+      <li class="s">Windows <small>in Store review</small></li>
+      <li class="end">
+        <div class="row"><img src="/starden/assets/logo.svg" width="36" height="36" alt=""><h2>Starden</h2></div>
+        <p>Photos, videos and files in one encrypted file. Up to three passwords on its own keyboard. No internet permission, no account. Free on Linux now.</p>
+        <p class="acts"><a class="b" href="/starden/">Visit</a><a class="b dark" href="https://github.com/ikramarshad/starden-linux#which-download">Free for Linux</a></p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="ride" style="--c:var(--purple)">
+    <p class="k">Purple line</p>
+    <ol>
+      <li class="s">100 languages</li>
+      <li class="s">Reel captions</li>
+      <li class="end">
+        <h2>Video Editor</h2>
+        <p>Subtitles from speech, word-by-word reel captions, quieter music. Offline, free for Windows.</p>
+        <p class="acts"><a class="b" href="https://github.com/ikramarshad/video_editor/releases/latest">Download</a><a class="t" href="https://youtu.be/bbHNT2aQ08Y">Guide</a><a class="t" href="https://github.com/ikramarshad/video_editor">Source</a></p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="ride" style="--c:var(--green)">
+    <p class="k">Green line</p>
+    <ol>
+      <li class="s">27 distros</li>
+      <li class="s">Offline</li>
+      <li class="end">
+        <h2>Linux Doctor</h2>
+        <p>Paste an error, get the reason and the fix. No internet, no AI model.</p>
+        <p class="acts"><a class="b" href="https://github.com/ikramarshad/linux_doctor">GitHub</a></p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="ride thin" style="--c:var(--orange)">
+    <p class="k">Orange line · Agent Skills</p>
+    <ol>
+      <li class="mid"><h3>codeshield</h3><p>Honeypots, decoy tarpits and an owner key, for apps you own.</p><p class="acts"><a class="t" href="https://github.com/ikramarshad/codeshield">GitHub →</a></p></li>
+      <li class="mid"><h3>Code Tree Explorer</h3><p>Any codebase as a clickable tree from its entry point.</p><p class="acts"><a class="t" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html">Live demo →</a><a class="t" href="https://github.com/ikramarshad/code-tree-explorer">GitHub</a></p></li>
+    </ol>
+  </section>
+
+  <section class="ride thin" style="--c:var(--teal)">
+    <p class="k">Teal line · Apps</p>
+    <ol>
+      <li class="mid"><h3>Apna Khata</h3><p>Expenses and udhaar, kept on your phone.</p><p class="acts"><a class="t" href="https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata">Google Play</a><a class="t" href="/apna-khata/">App page</a></p></li>
+      <li class="mid"><h3>Nearby Nest</h3><p>Phone and PC file sharing over your own Wi-Fi.</p><p class="acts"><a class="t" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download</a><a class="t" href="/nearby-nest/">App page</a></p></li>
+      <li class="mid"><h3>Frame Pro</h3><p>A whole snooker club, run from one counter.</p><p class="acts"><a class="t" href="/frame-pro/">App page</a></p></li>
+    </ol>
+  </section>
+
+  <section class="ride thinner" style="--c:var(--grey)">
+    <p class="k">Grey line · small extensions (Chrome)</p>
+    <ol class="compact">
+      <li><a href="https://github.com/ikramarshad/site-guard"><b>Site Guard</b></a> blocks miners, keyloggers and password thieves</li>
+      <li><a href="https://github.com/ikramarshad/click-guard"><b>Click Guard</b></a> warns before deceptive clicks</li>
+      <li><a href="https://github.com/ikramarshad/api-call-logger"><b>API Call Logger</b></a> records a page's API calls</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav aria-label="App pages and privacy">
+    <b>App pages</b> <a href="/starden/">Starden</a> <a href="/apna-khata/">Apna Khata</a> <a href="/nearby-nest/">Nearby Nest</a> <a href="/frame-pro/">Frame Pro</a>
+    <b>Privacy</b> <a href="/starden/privacy.html">Starden</a> <a href="/privacy.html">Apna Khata</a> <a href="/nearby-nest/privacy.html">Nearby Nest</a>
+  </nav>
+  <p>Free to ride. If a line saved you time, <a href="https://github.com/sponsors/ikramarshad">sponsor the next one</a>. · <a href="mailto:cybertech432@gmail.com">cybertech432@gmail.com</a></p>
+</footer>
+
+<script src="metro.js?v=2026-12-26"></script>
+</body>
+</html>
