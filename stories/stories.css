@@ -150,3 +150,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   padding: 11px 20px; border-radius: 99px; box-shadow: 0 8px 20px -8px rgba(0, 0, 0, .6);
 }
 @media (prefers-reduced-motion: reduce) { .slide img, .txt { animation: none; } }
+.section { scroll-margin-top: 64px; }
+.feed > .section:first-child { margin-top: 14px; }
+.feed .grid { margin-bottom: 8px; }
+.tile .ti { grid-row: 1 / 3; width: 40px; height: 40px; border-radius: 10px; background: #0b0f1f; object-fit: contain; }
+.tile.wide { grid-column: 1 / -1; }
+.feed .section { font-size: 19px; font-weight: 800; margin: 0; padding: 16px 14px 8px; border-top: 6px solid var(--bg-2); }

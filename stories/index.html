@@ -15,7 +15,7 @@
     document.documentElement.dataset.theme = t;
   })();
 </script>
-<link rel="stylesheet" href="stories.css?v=2026-12-26">
+<link rel="stylesheet" href="stories.css?v=2026-12-26b">
 </head>
 <body>
 <div class="app">
@@ -27,11 +27,11 @@
 
   <!-- ===== Profile ===== -->
   <section class="profile">
-    <button class="avatar ring" type="button" data-story="starden" aria-label="Watch all stories from the start">
+    <button class="avatar ring" type="button" data-story="android" aria-label="Watch all stories from the start">
       <img src="../assets/favicon.svg" width="80" height="80" alt="">
     </button>
     <div class="stats">
-      <div><b>3</b><span>main apps</span></div>
+      <div><b>4</b><span>platforms</span></div>
       <div><b>11</b><span>projects</span></div>
       <div><b>0</b><span>trackers</span></div>
     </div>
@@ -48,33 +48,37 @@
 
   <!-- ===== Story bubbles ===== -->
   <nav class="bubbles" aria-label="Stories">
-    <button type="button" data-story="starden"><span class="ring"><img src="/starden/assets/logo.svg" alt=""></span>Starden</button>
-    <button type="button" data-story="video"><span class="ring"><img src="../assets/os/video-editor-icon.png" alt=""></span>Video Editor</button>
-    <button type="button" data-story="ldoc"><span class="ring"><i style="background:#1e1e2e">🩺</i></span>Linux Doctor</button>
-    <button type="button" data-story="skills"><span class="ring"><i style="background:#7c2d12">🪤</i></span>Skills</button>
-    <button type="button" data-story="apps"><span class="ring"><i style="background:#0f766e">📒</i></span>Apps</button>
-    <button type="button" data-story="ext"><span class="ring small"><i style="background:#334155">🛡️</i></span>Extensions</button>
+    <button type="button" data-story="android"><span class="ring"><i style="background:#14532d">📱</i></span>Android</button>
+    <button type="button" data-story="windows"><span class="ring"><i style="background:#1e3a8a">🪟</i></span>Windows</button>
+    <button type="button" data-story="linux"><span class="ring"><i style="background:#1e1e2e">🐧</i></span>Linux</button>
+    <button type="button" data-story="skills"><span class="ring"><i style="background:#7c2d12">🧠</i></span>AI Skills</button>
+    <button type="button" data-story="ext"><span class="ring small"><i style="background:#334155">🧩</i></span>Extensions</button>
     <button type="button" data-story="sponsor"><span class="ring"><i style="background:#db61a2">💖</i></span>Sponsor</button>
   </nav>
 
   <!-- ===== Feed ===== -->
   <main class="feed">
 
+    <h2 class="section" id="android">📱 Android</h2>
     <article class="post">
-      <header><img class="pfp" src="/starden/assets/logo.svg" alt=""><div><b>Starden</b><small>Android · Windows · Linux</small></div><span class="tag">Main app</span></header>
-      <button class="media" type="button" data-story="starden" aria-label="Watch the Starden story">
+      <header><img class="pfp" src="/starden/assets/logo.svg" alt=""><div><b>Starden</b><small>Android · closed testing on Google Play</small></div><span class="tag">Main app</span></header>
+      <button class="media" type="button" data-story="android" aria-label="Watch the Android story">
         <img src="/starden/assets/shot-1.webp" width="540" height="960" loading="lazy" alt="Starden on Android: an open vault">
       </button>
       <div class="body">
         <p><b>Starden</b> keeps photos, videos and files in one encrypted file. Up to three passwords, typed on its own keyboard. No internet permission, no account.</p>
-        <ul class="status"><li class="live">Linux: free, out now</li><li>Android: closed testing on Google Play</li><li>Windows: in review at the Microsoft Store</li></ul>
-        <p class="acts"><a class="btn primary" href="/starden/">Visit the page</a><a class="btn" href="https://github.com/ikramarshad/starden-linux#which-download">Free for Linux</a></p>
+        <p class="acts"><a class="btn primary" href="/starden/">Visit the page</a></p>
       </div>
     </article>
+    <div class="grid">
+      <a class="tile" href="https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata"><i style="background:#0f766e">📒</i><b>Apna Khata</b><small>Money book · Google Play</small></a>
+      <a class="tile" href="/nearby-nest/"><i style="background:#1d4ed8">🪺</i><b>Nearby Nest</b><small>Wi-Fi file share</small></a>
+    </div>
 
+    <h2 class="section" id="windows">🪟 Windows</h2>
     <article class="post">
       <header><img class="pfp" src="../assets/os/video-editor-icon.png" alt=""><div><b>Video Editor</b><small>Windows · free</small></div><span class="tag">Main app</span></header>
-      <button class="media square" type="button" data-story="video" aria-label="Watch the Video Editor story">
+      <button class="media square" type="button" data-story="windows" aria-label="Watch the Windows story">
         <img src="../assets/news/video-editor.jpg" width="600" height="597" loading="lazy" alt="A reel frame with the caption CAN DO BOTH lit word by word">
       </button>
       <div class="body">
@@ -82,10 +86,16 @@
         <p class="acts"><a class="btn primary" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a><a class="btn" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a></p>
       </div>
     </article>
+    <div class="grid">
+      <a class="tile" href="/starden/"><img class="ti" src="/starden/assets/logo.svg" alt=""><b>Starden for Windows</b><small>In Microsoft Store review</small></a>
+      <a class="tile" href="/frame-pro/"><i style="background:#166534">🎱</i><b>Frame Pro</b><small>Snooker club software</small></a>
+      <a class="tile" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest"><i style="background:#1d4ed8">🪺</i><b>Nearby Nest</b><small>The PC half</small></a>
+    </div>
 
+    <h2 class="section" id="linux">🐧 Linux</h2>
     <article class="post">
       <header><span class="pfp emo" style="background:#1e1e2e">🩺</span><div><b>Linux Doctor</b><small>Terminal · 27 distros</small></div><span class="tag">Main app</span></header>
-      <button class="media square dark" type="button" data-story="ldoc" aria-label="Watch the Linux Doctor story">
+      <button class="media square dark" type="button" data-story="linux" aria-label="Watch the Linux story">
         <img src="../assets/os/linux-doctor.jpg" width="900" height="842" loading="lazy" alt="Linux Doctor answering three questions in a terminal">
       </button>
       <div class="body">
@@ -93,17 +103,21 @@
         <p class="acts"><a class="btn primary" href="https://github.com/ikramarshad/linux_doctor">Get it on GitHub</a></p>
       </div>
     </article>
-
-    <h2 class="section">More projects</h2>
     <div class="grid">
-      <a class="tile" href="https://github.com/ikramarshad/codeshield"><i style="background:#7c2d12">🪤</i><b>codeshield</b><small>Agent Skill: traps for scrapers</small></a>
-      <a class="tile" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html"><i style="background:#14532d">🌳</i><b>Code Tree Explorer</b><small>Agent Skill: code as a tree</small></a>
-      <a class="tile" href="/apna-khata/"><i style="background:#0f766e">📒</i><b>Apna Khata</b><small>Money book, Android</small></a>
-      <a class="tile" href="/nearby-nest/"><i style="background:#1d4ed8">🪺</i><b>Nearby Nest</b><small>Wi-Fi file share</small></a>
-      <a class="tile" href="/frame-pro/"><i style="background:#166534">🎱</i><b>Frame Pro</b><small>Snooker club software</small></a>
-      <a class="tile mini" href="https://github.com/ikramarshad/site-guard"><i style="background:#0f3d3a">🛡️</i><b>Site Guard</b><small>Chrome extension</small></a>
-      <a class="tile mini" href="https://github.com/ikramarshad/click-guard"><i style="background:#3b1d5e">🖱️</i><b>Click Guard</b><small>Chrome extension</small></a>
-      <a class="tile mini" href="https://github.com/ikramarshad/api-call-logger"><i style="background:#5a2508">📡</i><b>API Call Logger</b><small>Chrome extension</small></a>
+      <a class="tile wide" href="https://github.com/ikramarshad/starden-linux#which-download"><img class="ti" src="/starden/assets/logo.svg" alt=""><b>Starden for Linux · free, out now</b><small>.rpm, .deb and .tar.gz downloads</small></a>
+    </div>
+
+    <h2 class="section" id="tools">🧠 AI Skills</h2>
+    <div class="grid">
+      <a class="tile" href="https://github.com/ikramarshad/codeshield"><i style="background:#7c2d12">🪤</i><b>codeshield</b><small>Traps for scrapers</small></a>
+      <a class="tile" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html"><i style="background:#14532d">🌳</i><b>Code Tree Explorer</b><small>Code as a tree</small></a>
+    </div>
+
+    <h2 class="section" id="extensions">🧩 Extensions</h2>
+    <div class="grid">
+      <a class="tile mini" href="https://github.com/ikramarshad/site-guard"><i style="background:#0f3d3a">🛡️</i><b>Site Guard</b><small>Chrome</small></a>
+      <a class="tile mini" href="https://github.com/ikramarshad/click-guard"><i style="background:#3b1d5e">🖱️</i><b>Click Guard</b><small>Chrome</small></a>
+      <a class="tile mini" href="https://github.com/ikramarshad/api-call-logger"><i style="background:#5a2508">📡</i><b>API Call Logger</b><small>Chrome</small></a>
     </div>
   </main>
 
@@ -127,6 +141,6 @@
   </div>
 </div>
 
-<script src="stories.js?v=2026-12-26"></script>
+<script src="stories.js?v=2026-12-26b"></script>
 </body>
 </html>
