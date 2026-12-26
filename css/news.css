@@ -231,3 +231,40 @@ img:hover { filter: none; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Ears beside the masthead ---------- */
+.mast { position: relative; }
+.ear {
+  position: absolute; top: 14px; width: 170px; padding: 6px 8px;
+  border: 1px solid var(--rule); font-size: 12px; line-height: 1.35; text-align: center; color: var(--ink-2);
+}
+.ear b { display: block; font: 700 11px Georgia, serif; letter-spacing: .2em; text-transform: uppercase; color: var(--red); margin-bottom: 2px; }
+.ear a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.ear.left { left: 0; } .ear.right { right: 0; }
+@media (max-width: 1060px) { .ear { display: none; } }
+
+/* ---------- Breaking-news ticker ---------- */
+.ticker {
+  display: flex; align-items: stretch; margin-top: 8px;
+  border: 2px solid var(--ink); background: var(--paper-2); overflow: hidden;
+}
+.ticker-label {
+  flex: none; display: flex; align-items: center; padding: 0 12px;
+  background: var(--red); color: var(--paper);
+  font: 700 13px Georgia, serif; letter-spacing: .18em; text-transform: uppercase;
+}
+.ticker-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--paper); margin-right: 8px; animation: blink 1.2s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.ticker-track { flex: 1; overflow: hidden; display: flex; white-space: nowrap; }
+.ticker-run { flex: none; display: flex; animation: crawl 60s linear infinite; padding: 7px 0; }
+.ticker:hover .ticker-run, .ticker:focus-within .ticker-run { animation-play-state: paused; }
+.ticker-run a { font: 700 15px "Old Standard TT", Georgia, serif; text-decoration: none; padding: 0 22px; position: relative; }
+.ticker-run a::after { content: "◆"; position: absolute; right: -6px; font-size: 9px; top: 4px; color: var(--red); }
+.ticker-run a:hover { text-decoration: underline; }
+@keyframes crawl { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { white-space: normal; }
+  .ticker-run { animation: none; flex-wrap: wrap; }
+  .ticker-run[aria-hidden] { display: none; }
+  .ticker-label::before { animation: none; }
+}
