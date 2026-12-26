@@ -14,6 +14,15 @@
   var issue = document.getElementById('issue');
   if (issue) issue.textContent = String(now.getDate());
 
+  // Ticker: a second copy of the headlines makes the loop seamless.
+  var run = document.querySelector('.ticker-run');
+  if (run) {
+    var copy = run.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; });
+    run.parentNode.appendChild(copy);
+  }
+
   // Theme: remember the reader's choice; otherwise follow the device.
   function apply(theme, save) {
     root.dataset.theme = theme;

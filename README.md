@@ -10,7 +10,9 @@ My portfolio, printed as a newspaper front page.
 - **Classifieds:** the small browser extensions (Site Guard, Click Guard, API Call Logger).
 - **Arts, notice and letters:** my stick-figure films, [GitHub Sponsors](https://github.com/sponsors/ikramarshad), and how to say hi.
 
-It has a **day edition** (light) and a **night edition** (dark). It follows your device at first; the button in the top strap switches it and remembers your choice.
+On phones the main address opens the **Stories** edition at [/portfolio/stories/](https://ikramarshad.github.io/portfolio/stories/) (a profile with story bubbles); computers get the newspaper. `?paper` keeps the newspaper on a phone.
+
+The paper has a breaking-news ticker under the section bar. It has a **day edition** (light) and a **night edition** (dark). It follows your device at first; the button in the top strap switches it and remembers your choice.
 
 The earlier movie-theater version is still printed at [/portfolio/cinema/](https://ikramarshad.github.io/portfolio/cinema/).
 

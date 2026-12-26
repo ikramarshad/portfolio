@@ -15,6 +15,19 @@
 <link rel="canonical" href="https://ikramarshad.github.io/portfolio/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script>
+  // Phones get the Stories edition. ?paper (or a click on "Newspaper edition") keeps the newspaper.
+  (function () {
+    var keep = /[?&]paper\b/.test(location.search);
+    try {
+      if (keep) sessionStorage.setItem('ikram-edition', 'paper');
+      else if (sessionStorage.getItem('ikram-edition') === 'paper') keep = true;
+    } catch (e) {}
+    if (!keep && matchMedia('(max-width: 760px)').matches) {
+      location.replace('stories/' + location.hash);
+    }
+  })();
+</script>
+<script>
   (function () {
     var t = null;
     try { t = localStorage.getItem('ikram-times-theme'); } catch (e) {}
@@ -25,7 +38,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/news.css?v=2026-12-26b">
+<link rel="stylesheet" href="css/news.css?v=2026-12-26c">
 </head>
 <body>
 <div class="paper">
@@ -40,6 +53,14 @@
       </button>
     </div>
     <div class="mast">
+      <aside class="ear left" aria-label="Weather">
+        <b>Weather</b>
+        Fully offline. 0% chance of trackers.
+      </aside>
+      <aside class="ear right" aria-label="Top story">
+        <b>Top story</b>
+        <a href="#front">Starden is out free for Linux</a>
+      </aside>
       <h1>The Ikram Times</h1>
       <p class="motto">“All the apps fit to print.” Private, offline software, written and printed by Ikram Arshad.</p>
     </div>
@@ -52,6 +73,19 @@
       <a href="#sponsor">Sponsor</a>
       <a href="#letters">Letters</a>
     </nav>
+    <div class="ticker" aria-label="Latest headlines">
+      <span class="ticker-label">Breaking</span>
+      <div class="ticker-track"><div class="ticker-run">
+        <a href="https://github.com/ikramarshad/starden-linux#which-download">Starden for Linux is out, and it is free</a>
+        <a href="/starden/">Starden for Android in closed testing on Google Play</a>
+        <a href="/starden/">Windows edition of Starden in review at the Microsoft Store</a>
+        <a href="https://github.com/ikramarshad/video_editor/releases/latest">Video Editor writes subtitles in 100 languages, Roman Urdu included</a>
+        <a href="https://github.com/ikramarshad/linux_doctor">Linux Doctor: 27 distros, zero internet needed</a>
+        <a href="https://github.com/ikramarshad/codeshield">codeshield listed free on Agensi</a>
+        <a href="https://github.com/ikramarshad/code-tree-explorer">Code Tree Explorer goes open source</a>
+        <a href="https://github.com/sponsors/ikramarshad">Readers can now sponsor the presses</a>
+      </div></div>
+    </div>
   </header>
 
   <main>
@@ -206,9 +240,9 @@
       <span>Privacy:</span>
       <a href="/starden/privacy.html">Starden</a><a href="/privacy.html">Apna Khata</a><a href="/nearby-nest/privacy.html">Nearby Nest</a>
     </nav>
-    <p>Printed on GitHub Pages · <a href="cinema/">Yesterday's edition: the cinema version</a> · <a href="https://github.com/ikramarshad/portfolio">Source of this paper</a></p>
+    <p>Printed on GitHub Pages · <a href="stories/">Phone edition: Stories</a> · <a href="cinema/">Yesterday's edition: the cinema version</a> · <a href="https://github.com/ikramarshad/portfolio">Source of this paper</a></p>
   </footer>
 </div>
-<script src="js/news.js?v=2026-12-26b"></script>
+<script src="js/news.js?v=2026-12-26c"></script>
 </body>
 </html>
