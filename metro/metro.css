@@ -1,0 +1,167 @@
+/* Transit map portfolio. Light (day) and dark (night). */
+:root {
+  --paper: #f6f4ee;
+  --card: #ffffff;
+  --ink: #1b1b1b;
+  --ink-2: #555;
+  --line: #e2ded4;
+  --blue: #2563eb; --purple: #7c3aed; --green: #16a34a;
+  --orange: #ea580c; --teal: #0f766e; --grey: #9ca3af;
+  --shadow: 0 18px 40px -20px rgba(0, 0, 0, .35);
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --paper: #0f1318;
+  --card: #1a2029;
+  --ink: #e9edf2;
+  --ink-2: #a9b2bf;
+  --line: #2a313b;
+  --blue: #4f8bff; --purple: #a172ff; --green: #2fc46a;
+  --orange: #ff7a33; --teal: #22b3a3; --grey: #6b7380;
+  --shadow: 0 18px 40px -20px rgba(0, 0, 0, .8);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  transition: background .35s ease, color .35s ease;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+/* ---------- Header ---------- */
+.top {
+  max-width: 1440px; margin: 0 auto; padding: 36px 56px 0;
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap;
+}
+.eyebrow { margin: 0; font-weight: 700; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-2); }
+h1 { margin: 6px 0 0; font-weight: 800; font-size: clamp(32px, 4vw, 48px); line-height: 1.02; letter-spacing: -.02em; }
+.lede { margin: 12px 0 0; color: var(--ink-2); font-size: 17px; max-width: 560px; line-height: 1.45; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill {
+  display: inline-block; padding: 8px 14px; border-radius: 99px;
+  background: var(--card); border: 1px solid var(--line); box-shadow: 0 6px 16px -12px rgba(0, 0, 0, .4);
+  font-weight: 700; font-size: 14px; text-decoration: none;
+}
+.pill:hover { border-color: var(--ink-2); }
+.pill.sponsor { background: #db61a2; border-color: #db61a2; color: #fff; }
+.theme .to-light { display: none; }
+[data-theme="dark"] .theme .to-light { display: inline; }
+[data-theme="dark"] .theme .to-dark { display: none; }
+
+/* ---------- Big map ---------- */
+.map-wrap { position: relative; max-width: 1440px; margin: -150px auto 0; overflow: hidden; }
+.map { position: absolute; left: 0; top: 0; width: 1440px; height: 930px; transform-origin: 0 0; }
+.tracks { position: absolute; left: 0; top: 0; width: 1440px; height: 860px; }
+.ln { fill: none; stroke: var(--c); stroke-linecap: round; stroke-linejoin: round; }
+.home { fill: var(--paper); stroke: var(--ink); stroke-width: 6; }
+.term circle { fill: var(--paper); stroke: var(--c); stroke-width: 7; }
+.stop circle { fill: var(--paper); stroke: var(--ink); stroke-width: 4; }
+.small circle { fill: var(--paper); stroke: var(--c); stroke-width: 4; }
+
+.you {
+  position: absolute; background: var(--ink); color: var(--paper);
+  font-weight: 800; font-size: 13px; padding: 6px 10px; border-radius: 6px;
+}
+.lbl, .st {
+  position: absolute; white-space: nowrap;
+  font-weight: 600; font-size: 13px; color: var(--ink-2);
+  background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px;
+}
+.st { color: var(--c); border-color: color-mix(in srgb, var(--c) 45%, var(--line)); font-weight: 700; }
+.st:hover, .st.on { background: var(--c); color: #fff; }
+[data-theme="dark"] .st:hover, [data-theme="dark"] .st.on { color: #0f1318; }
+
+.card {
+  position: absolute; background: var(--card); border-radius: 14px; box-shadow: var(--shadow);
+  padding: 14px 16px; border-top: 6px solid var(--c);
+}
+.k { margin: 0; font-weight: 600; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-2); }
+.card h2, .ride h2 { margin: 2px 0 0; font-weight: 800; font-size: 24px; }
+.card p, .ticket p { margin: 6px 0; font-size: 14px; color: var(--ink-2); line-height: 1.42; }
+.row { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
+.row img { width: 40px; height: 40px; }
+.status { list-style: none; margin: 6px 0; padding: 0; font-size: 13px; color: var(--ink-2); }
+.status li { position: relative; padding-left: 15px; margin: 2px 0; }
+.status li::before { content: ""; position: absolute; left: 0; top: 5px; width: 8px; height: 8px; border-radius: 50%; background: #f59e0b; }
+.status li.live::before { background: #22c55e; }
+.acts { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-top: 10px !important; }
+.b {
+  display: inline-block; background: var(--c); color: #fff; text-decoration: none;
+  font-weight: 700; font-size: 13px; padding: 6px 13px; border-radius: 99px;
+}
+[data-theme="dark"] .b { color: #0f1318; }
+.b.dark { background: var(--ink); color: var(--paper); }
+.b:hover { filter: brightness(1.1); }
+.t { font-weight: 700; font-size: 13px; }
+
+.legend {
+  position: absolute; left: 56px; top: 520px; display: grid; gap: 5px;
+  background: var(--card); border-radius: 12px; padding: 14px 18px; font-size: 13px; box-shadow: var(--shadow);
+}
+.legend span { display: flex; align-items: center; gap: 8px; }
+.legend i { width: 26px; height: 6px; border-radius: 3px; }
+.legend i.thin { height: 4px; } .legend i.thinner { height: 3px; }
+.legend small { color: var(--ink-2); margin-top: 4px; }
+.legend { left: 56px; top: 800px; white-space: nowrap; grid-auto-flow: column; grid-template-rows: auto; align-items: center; gap: 14px; padding: 10px 16px; }
+.legend small { margin-top: 0; }
+
+.ticket {
+  position: absolute; z-index: 20; width: 280px;
+  background: var(--card); border-radius: 12px; box-shadow: var(--shadow);
+  border: 2px dashed var(--c); padding: 14px 16px;
+}
+.ticket[hidden] { display: none; }
+.ticket h3 { margin: 2px 0 0; font-size: 20px; font-weight: 800; }
+.ticket .x {
+  position: absolute; right: 8px; top: 6px; border: 0; background: none; font-size: 22px; line-height: 1; color: var(--ink-2);
+}
+
+/* ---------- Route (phones) ---------- */
+.route { display: none; }
+@media (max-width: 899px) {
+  .top { padding: 24px 18px 0; }
+  .map-wrap, .tap { display: none; }
+  .route { display: block; padding: 22px 18px 8px; }
+  .you-row { display: flex; align-items: center; gap: 10px; font-size: 15px; margin-left: 2px; }
+  .dot.home { width: 26px; height: 26px; border-radius: 50%; border: 6px solid var(--ink); background: var(--paper); flex: none; }
+  .ride { position: relative; margin: 0 0 0 11px; padding: 18px 0 6px 26px; border-left: 8px solid var(--c); }
+  .ride.thin { border-left-width: 5px; padding-left: 29px; }
+  .ride.thinner { border-left-width: 3px; padding-left: 31px; }
+  .ride > .k { color: var(--c); font-weight: 800; margin-bottom: 8px; }
+  .ride ol { list-style: none; margin: 0; padding: 0; }
+  .ride li { position: relative; margin: 0 0 12px; }
+  .ride li::before {
+    content: ""; position: absolute; left: -45px; top: 4px;
+    width: 14px; height: 14px; border-radius: 50%; background: var(--paper); border: 4px solid var(--ink);
+  }
+  .ride.thin li::before { left: -44px; border-color: var(--c); }
+  .ride.thinner li::before { left: -41px; width: 10px; height: 10px; border-width: 3px; border-color: var(--c); top: 5px; }
+  .ride .s { font-weight: 700; font-size: 15px; }
+  .ride .s small { font-weight: 500; color: var(--ink-2); margin-left: 6px; }
+  .ride .end, .ride .mid {
+    background: var(--card); border-radius: 12px; box-shadow: var(--shadow); padding: 12px 14px; border-top: 5px solid var(--c);
+  }
+  .ride .end::before { left: -51px; top: 12px; width: 22px; height: 22px; border: 6px solid var(--c); }
+  .ride .mid::before { top: 14px; }
+  .ride p { margin: 6px 0; font-size: 14px; color: var(--ink-2); line-height: 1.45; }
+  .ride h3 { margin: 0; font-size: 18px; font-weight: 800; }
+  .compact li { font-size: 14px; color: var(--ink-2); line-height: 1.4; }
+  .compact b { color: var(--ink); }
+}
+
+/* ---------- Footer ---------- */
+.foot {
+  max-width: 1440px; margin: 0 auto; padding: 18px 20px 30px; text-align: center;
+  font-size: 13px; color: var(--ink-2); border-top: 1px solid var(--line);
+}
+.foot nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; }
+.foot nav b { color: var(--ink); margin-left: 8px; }
+.foot p { margin: 8px 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .trains { display: none; }
+  body { transition: none; }
+}
