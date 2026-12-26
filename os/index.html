@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ikram OS · Portfolio of Ikram Arshad</title>
+<meta name="description" content="Ikram Arshad's portfolio as a little desktop: Starden, Video Editor and Linux Doctor open as windows; apps, Agent Skills and browser extensions as icons.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ikramarshad.github.io/portfolio/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('ikram-os-theme'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="os.css?v=2026-12-26">
+</head>
+<body>
+
+<header class="bar">
+  <button class="logo" type="button" data-open="about">◉ Ikram OS</button>
+  <nav class="menu" aria-label="Menu">
+    <button type="button" data-open="apps">Apps</button>
+    <button type="button" data-open="tools">Tools</button>
+    <button type="button" data-open="sponsor">Sponsor</button>
+    <button type="button" data-open="hi">Say hi</button>
+  </nav>
+  <span class="spacer"></span>
+  <button class="theme" id="theme" type="button" aria-label="Switch light and dark mode"><span class="to-dark">☾</span><span class="to-light">☀</span></button>
+  <time class="clock" id="clock"></time>
+</header>
+
+<main class="desk" id="desk">
+
+  <div class="sticky" role="note">
+    <b>Hi, I'm Ikram 👋</b>
+    I build private, offline apps. My big three are open on the desktop. Open the icons and the dock for the rest.
+  </div>
+
+  <!-- ===== Desktop icons ===== -->
+  <nav class="icons" aria-label="Desktop icons">
+    <button type="button" data-open="codeshield"><span>🪤</span>codeshield</button>
+    <button type="button" data-open="codetree"><span>🌳</span>Code Tree Explorer</button>
+    <button type="button" data-open="apnakhata"><span>📒</span>Apna Khata</button>
+    <button type="button" data-open="nearbynest"><span>🪺</span>Nearby Nest</button>
+    <button type="button" data-open="framepro"><span>🎱</span>Frame Pro</button>
+    <button type="button" data-open="pages"><span>📁</span>App pages &amp; privacy</button>
+    <a href="../"><span>📰</span>Newspaper edition</a>
+  </nav>
+
+  <!-- ===== Main windows (open at start) ===== -->
+  <section class="win main w-starden" data-id="starden" aria-labelledby="t-starden">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close Starden"></button><button class="min" aria-label="Minimise Starden"></button><button class="max" aria-label="Maximise Starden"></button></span><span class="title" id="t-starden">Starden · encrypted vault</span></div>
+    <div class="in split">
+      <img class="phone" src="/starden/assets/screen-1.webp" width="360" height="780" alt="Starden's vault screen with folders, files and photos">
+      <div>
+        <img class="app-logo" src="/starden/assets/logo.svg" width="48" height="48" alt="">
+        <h2>Starden</h2>
+        <p>Photos, videos and files in one encrypted file. Up to three passwords, typed on its own keyboard. No internet permission, no account.</p>
+        <ul class="status">
+          <li class="live">Linux: free download, out now</li>
+          <li>Android: closed testing on Google Play</li>
+          <li>Windows: in review at the Microsoft Store</li>
+        </ul>
+        <p class="actions"><a class="btn" href="/starden/">Open page</a><a class="btn blue" href="https://github.com/ikramarshad/starden-linux#which-download">Free for Linux</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="win main w-video" data-id="video" aria-labelledby="t-video">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close Video Editor"></button><button class="min" aria-label="Minimise Video Editor"></button><button class="max" aria-label="Maximise Video Editor"></button></span><span class="title" id="t-video">Video Editor</span></div>
+    <div class="in">
+      <div class="head"><img src="../assets/os/video-editor-icon.png" width="52" height="52" alt=""><h2>Video Editor</h2></div>
+      <img class="still" src="../assets/news/video-editor.jpg" width="600" height="597" loading="lazy" alt="A reel frame with the caption CAN DO BOTH lit word by word">
+      <p>Subtitles from speech in 100 languages, Roman Urdu included. Word-by-word reel captions, and loud music turned down under the voice. Offline, free for Windows.</p>
+      <p class="actions"><a class="btn purple" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a><a class="link" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a><a class="link" href="https://github.com/ikramarshad/video_editor">Source</a></p>
+    </div>
+  </section>
+
+  <section class="win main w-ldoc" data-id="ldoc" aria-labelledby="t-ldoc">
+    <div class="tb dark"><span class="dots"><button class="close" aria-label="Close Linux Doctor"></button><button class="min" aria-label="Minimise Linux Doctor"></button><button class="max" aria-label="Maximise Linux Doctor"></button></span><span class="title" id="t-ldoc">Linux Doctor · ldoc</span></div>
+    <div class="term" id="term" aria-label="Linux Doctor example in a terminal"><span class="y">$ ldoc "E: Unable to locate package neofetch"</span>
+<span class="c">Why it happens</span>
+  The package list is old, or the package lives in "universe".
+<span class="c">How to fix it</span>
+  <span class="g">$ sudo apt update</span>
+<span class="y">$ ldoc --about</span>
+  Offline Linux expert · 27 distros · no internet, no AI model
+  <a href="https://github.com/ikramarshad/linux_doctor">github.com/ikramarshad/linux_doctor</a> <span class="cursor">▋</span></div>
+  </section>
+
+  <!-- ===== Small windows (opened from icons, dock and menu) ===== -->
+  <section class="win small" data-id="codeshield" hidden aria-labelledby="t-cs">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-cs">codeshield · Agent Skill</span></div>
+    <div class="in"><h3>🪤 codeshield</h3><p>Honeypots, decoy tarpits that waste a bot's time, rate limits and an owner key, for apps you own. It shows a menu and adds only what you pick.</p>
+      <p class="actions"><a class="btn" href="https://github.com/ikramarshad/codeshield">Get it on GitHub</a></p></div>
+  </section>
+
+  <section class="win small" data-id="codetree" hidden aria-labelledby="t-ct">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-ct">Code Tree Explorer · Agent Skill</span></div>
+    <div class="in"><h3>🌳 Code Tree Explorer</h3><p>Turns any codebase into a tree that starts at the entry point: zoom, search and click any box for a short explanation. One offline page.</p>
+      <p class="actions"><a class="btn" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html">Live demo</a><a class="link" href="https://github.com/ikramarshad/code-tree-explorer">GitHub</a></p></div>
+  </section>
+
+  <section class="win small" data-id="apnakhata" hidden aria-labelledby="t-ak">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-ak">Apna Khata · Android</span></div>
+    <div class="in"><h3>📒 Apna Khata</h3><p>Expenses and udhaar, kept on your phone. Who owes whom, finally settled.</p>
+      <p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata">Google Play</a><a class="link" href="/apna-khata/">App page</a></p></div>
+  </section>
+
+  <section class="win small" data-id="nearbynest" hidden aria-labelledby="t-nn">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-nn">Nearby Nest · Android + Windows</span></div>
+    <div class="in"><h3>🪺 Nearby Nest</h3><p>Share files between a phone and a PC over your own Wi-Fi. No cloud in between.</p>
+      <p class="actions"><a class="btn" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download</a><a class="link" href="/nearby-nest/">App page</a></p></div>
+  </section>
+
+  <section class="win small" data-id="framepro" hidden aria-labelledby="t-fp">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-fp">Frame Pro · Windows</span></div>
+    <div class="in"><h3>🎱 Frame Pro</h3><p>Tables, timers, bills and staff. A whole snooker club, run from one counter.</p>
+      <p class="actions"><a class="btn" href="/frame-pro/">App page</a></p></div>
+  </section>
+
+  <section class="win small" data-id="siteguard" hidden aria-labelledby="t-sg">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-sg">Site Guard · Chrome extension</span></div>
+    <div class="in"><h3>🛡️ Site Guard</h3><p>Blocks crypto miners, keyloggers and password thieves on web pages.</p>
+      <p class="actions"><a class="btn" href="https://github.com/ikramarshad/site-guard">GitHub</a><a class="link" href="https://ikramarshad.github.io/site-guard-test/">Try the test page</a></p></div>
+  </section>
+
+  <section class="win small" data-id="clickguard" hidden aria-labelledby="t-cg">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-cg">Click Guard · Chrome extension</span></div>
+    <div class="in"><h3>🖱️ Click Guard</h3><p>The link said “Download”, it went somewhere else. Click Guard warns before deceptive clicks.</p>
+      <p class="actions"><a class="btn" href="https://github.com/ikramarshad/click-guard">GitHub</a></p></div>
+  </section>
+
+  <section class="win small" data-id="apilogger" hidden aria-labelledby="t-al">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-al">API Call Logger · Chrome extension</span></div>
+    <div class="in"><h3>📡 API Call Logger</h3><p>Records every fetch, XHR, GraphQL and WebSocket call a page makes, with a DevTools panel and exports.</p>
+      <p class="actions"><a class="btn" href="https://github.com/ikramarshad/api-call-logger">GitHub</a></p></div>
+  </section>
+
+  <section class="win small" data-id="sponsor" hidden aria-labelledby="t-sp">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-sp">Sponsor</span></div>
+    <div class="in center"><h3>💖 Keep the lights on</h3><p>Most of these apps and tools are free. If one saved you time, you can support the work on GitHub Sponsors.</p>
+      <p class="actions"><a class="btn pink" href="https://github.com/sponsors/ikramarshad">Sponsor on GitHub</a></p></div>
+  </section>
+
+  <section class="win small" data-id="hi" hidden aria-labelledby="t-hi">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-hi">Say hi</span></div>
+    <div class="in"><h3>✉️ Say hi</h3><p><a href="https://github.com/ikramarshad/portfolio/issues/new?title=Hi%20Ikram!">Open a note on GitHub</a><br><a href="mailto:cybertech432@gmail.com">cybertech432@gmail.com</a><br><a href="https://github.com/ikramarshad">All my projects on GitHub</a></p></div>
+  </section>
+
+  <section class="win small" data-id="apps" hidden aria-labelledby="t-apps">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-apps">Apps</span></div>
+    <div class="in list">
+      <button type="button" data-open="starden">⭐ <b>Starden</b> encrypted vault</button>
+      <button type="button" data-open="video">🎬 <b>Video Editor</b> subtitles and captions</button>
+      <button type="button" data-open="ldoc">🩺 <b>Linux Doctor</b> offline Linux help</button>
+      <button type="button" data-open="apnakhata">📒 <b>Apna Khata</b> money book</button>
+      <button type="button" data-open="nearbynest">🪺 <b>Nearby Nest</b> Wi-Fi file share</button>
+      <button type="button" data-open="framepro">🎱 <b>Frame Pro</b> snooker club software</button>
+    </div>
+  </section>
+
+  <section class="win small" data-id="tools" hidden aria-labelledby="t-tools">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-tools">Tools</span></div>
+    <div class="in list">
+      <button type="button" data-open="codeshield">🪤 <b>codeshield</b> Agent Skill</button>
+      <button type="button" data-open="codetree">🌳 <b>Code Tree Explorer</b> Agent Skill</button>
+      <button type="button" data-open="siteguard">🛡️ <b>Site Guard</b> Chrome</button>
+      <button type="button" data-open="clickguard">🖱️ <b>Click Guard</b> Chrome</button>
+      <button type="button" data-open="apilogger">📡 <b>API Call Logger</b> Chrome</button>
+    </div>
+  </section>
+
+  <section class="win small" data-id="pages" hidden aria-labelledby="t-pages">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-pages">App pages &amp; privacy</span></div>
+    <div class="in"><p><b>App pages:</b> <a href="/starden/">Starden</a> · <a href="/apna-khata/">Apna Khata</a> · <a href="/nearby-nest/">Nearby Nest</a> · <a href="/frame-pro/">Frame Pro</a></p>
+      <p><b>Privacy:</b> <a href="/starden/privacy.html">Starden</a> · <a href="/privacy.html">Apna Khata</a> · <a href="/nearby-nest/privacy.html">Nearby Nest</a></p></div>
+  </section>
+
+  <section class="win small" data-id="about" hidden aria-labelledby="t-about">
+    <div class="tb"><span class="dots"><button class="close" aria-label="Close"></button><button class="min" aria-label="Minimise"></button><button class="max" aria-label="Maximise"></button></span><span class="title" id="t-about">About Ikram OS</span></div>
+    <div class="in center"><h3>◉ Ikram OS</h3><p>Version 2026.12 · made by Ikram Arshad in Bahrain.<br>Runs on chai. No internet needed for the apps, only for this page.</p>
+      <p class="actions"><a class="link" href="../">Newspaper edition</a><a class="link" href="../cinema/">Cinema edition</a></p></div>
+  </section>
+</main>
+
+<nav class="dock" aria-label="Dock">
+  <button type="button" data-open="starden"><i style="background:#0b0f1f">⭐</i><small>Starden</small></button>
+  <button type="button" data-open="video"><i style="background:#4c2a9a">🎬</i><small>Video</small></button>
+  <button type="button" data-open="ldoc"><i style="background:#1e1e2e">🩺</i><small>ldoc</small></button>
+  <span class="sep"></span>
+  <button type="button" class="ext" data-open="siteguard"><i style="background:#0f3d3a">🛡️</i><small>Site Guard</small></button>
+  <button type="button" class="ext" data-open="clickguard"><i style="background:#3b1d5e">🖱️</i><small>Click Guard</small></button>
+  <button type="button" class="ext" data-open="apilogger"><i style="background:#5a2508">📡</i><small>API Logger</small></button>
+  <span class="sep"></span>
+  <button type="button" data-open="sponsor"><i style="background:#db61a2">💖</i><small>Sponsor</small></button>
+</nav>
+
+<script src="os.js?v=2026-12-26"></script>
+</body>
+</html>
