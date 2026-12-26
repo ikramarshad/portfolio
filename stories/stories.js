@@ -6,42 +6,42 @@
   function img(src, fit, bg) { return { img: src, fit: fit || 'cover', bg: bg || '#000' }; }
   function txt(emoji, title, text, bg) { return { emoji: emoji, title: title, text: text, bg: bg }; }
 
+  var SHOT = 'linear-gradient(#142047,#0a0f1d)';
+  var VE = 'https://github.com/ikramarshad/video_editor/releases/latest';
+  var LD = 'https://github.com/ikramarshad/linux_doctor';
   var S = [
-    { id: 'starden', name: 'Starden', sub: 'Encrypted vault', pic: '<img src="/starden/assets/logo.svg" alt="">',
+    { id: 'android', name: 'Android', sub: 'Apps for your phone', pic: '<i style="background:#14532d">📱</i>',
       slides: [
-        [img('/starden/assets/shot-1.webp', 'contain', 'linear-gradient(#142047,#0a0f1d)'), ['Visit the page', '/starden/']],
-        [img('/starden/assets/shot-3.webp', 'contain', 'linear-gradient(#142047,#0a0f1d)'), ['Visit the page', '/starden/']],
-        [img('/starden/assets/shot-4.webp', 'contain', 'linear-gradient(#142047,#0a0f1d)'), ['Visit the page', '/starden/']],
-        [img('/starden/assets/shot-7.webp', 'contain', 'linear-gradient(#142047,#0a0f1d)'), ['Visit the page', '/starden/']],
-        [txt('🐧', 'Free on Linux, now', 'Android is in closed testing on Google Play. Windows is in review at the Microsoft Store.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'),
-          ['Download for Linux', 'https://github.com/ikramarshad/starden-linux#which-download']]
+        [img('/starden/assets/shot-1.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
+        [img('/starden/assets/shot-3.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
+        [img('/starden/assets/shot-4.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
+        [txt('🧪', 'Starden: closed testing', 'The Android app is in closed testing on Google Play.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Visit the page', '/starden/']],
+        [txt('📒', 'Apna Khata', 'Expenses and udhaar, kept on your phone. Who owes whom, finally settled.', 'linear-gradient(160deg,#042f2e,#0f766e)'), ['Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
+        [txt('🪺', 'Nearby Nest', 'Phone and PC share files over your own Wi-Fi. No cloud in between.', 'linear-gradient(160deg,#172554,#2563eb)'), ['Download', 'https://github.com/ikramarshad/Nearby_Nest/releases/latest']]
       ] },
-    { id: 'video', name: 'Video Editor', sub: 'Windows · free', pic: '<img src="../assets/os/video-editor-icon.png" alt="">',
+    { id: 'windows', name: 'Windows', sub: 'Software for your PC', pic: '<i style="background:#1e3a8a">🪟</i>',
       slides: [
-        [txt('🎙️', 'Speech to subtitles', 'In 100 languages, Roman Urdu included. Runs on your PC, offline.', 'linear-gradient(160deg,#2e1065,#7c3aed)'), ['Download free', 'https://github.com/ikramarshad/video_editor/releases/latest']],
-        [img('../assets/news/video-editor.jpg', 'contain', '#0b0b0f'), ['Download free', 'https://github.com/ikramarshad/video_editor/releases/latest']],
-        [txt('🎵', 'Music down, voice up', 'Turns loud music down under the voice, so the words come through.', 'linear-gradient(160deg,#4a044e,#c026d3)'), ['Watch the guide', 'https://youtu.be/bbHNT2aQ08Y']]
+        [txt('🎙️', 'Video Editor: speech to subtitles', 'In 100 languages, Roman Urdu included. Runs on your PC, offline. Free.', 'linear-gradient(160deg,#2e1065,#7c3aed)'), ['Download free', VE]],
+        [img('../assets/news/video-editor.jpg', 'contain', '#0b0b0f'), ['Download free', VE]],
+        [txt('🎵', 'Music down, voice up', 'Video Editor turns loud music down under the voice, so the words come through.', 'linear-gradient(160deg,#4a044e,#c026d3)'), ['Watch the guide', 'https://youtu.be/bbHNT2aQ08Y']],
+        [txt('🔒', 'Starden for Windows', 'The encrypted vault on the PC. In review at the Microsoft Store, not on sale yet.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Read more', '/starden/']],
+        [txt('🎱', 'Frame Pro', 'Tables, timers, bills and staff. A whole snooker club, run from one counter.', 'linear-gradient(160deg,#052e16,#166534)'), ['App page', '/frame-pro/']]
       ] },
-    { id: 'ldoc', name: 'Linux Doctor', sub: 'Terminal · 27 distros', pic: '<i style="background:#1e1e2e">🩺</i>',
+    { id: 'linux', name: 'Linux', sub: 'Terminal and desktop', pic: '<i style="background:#1e1e2e">🐧</i>',
       slides: [
-        [txt('🩺', 'Paste an error.', 'Get why it happens and how to fix it, for your exact distro.', 'linear-gradient(160deg,#052e16,#16a34a)'), ['Get it on GitHub', 'https://github.com/ikramarshad/linux_doctor']],
-        [img('../assets/os/linux-doctor.jpg', 'contain', '#1e1e2e'), ['Get it on GitHub', 'https://github.com/ikramarshad/linux_doctor']],
-        [txt('📴', 'No internet. No AI model.', 'Everything it knows is inside. Works on a server with no network.', 'linear-gradient(160deg,#111827,#374151)'), ['Get it on GitHub', 'https://github.com/ikramarshad/linux_doctor']]
+        [txt('🩺', 'Linux Doctor: paste an error.', 'Get why it happens and how to fix it, for your exact distro. 27 distros.', 'linear-gradient(160deg,#052e16,#16a34a)'), ['Get it on GitHub', LD]],
+        [img('../assets/os/linux-doctor.jpg', 'contain', '#1e1e2e'), ['Get it on GitHub', LD]],
+        [txt('📴', 'No internet. No AI model.', 'Everything Linux Doctor knows is inside. Works on a server with no network.', 'linear-gradient(160deg,#111827,#374151)'), ['Get it on GitHub', LD]],
+        [txt('🐧', 'Starden for Linux: free, out now', '.rpm, .deb and .tar.gz. Red Hat 9 and newer first.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Download for Linux', 'https://github.com/ikramarshad/starden-linux#which-download']]
       ] },
-    { id: 'skills', name: 'Agent Skills', sub: 'Free, for developers', pic: '<i style="background:#7c2d12">🪤</i>',
+    { id: 'skills', name: 'AI Skills', sub: 'Free, for developers', pic: '<i style="background:#7c2d12">🧠</i>',
       slides: [
         [txt('🪤', 'codeshield', 'Honeypots, decoy tarpits that waste a bot\'s time, rate limits and an owner key, for apps you own.', 'linear-gradient(160deg,#431407,#ea580c)'), ['Get it on GitHub', 'https://github.com/ikramarshad/codeshield']],
         [txt('🌳', 'Code Tree Explorer', 'Any codebase as a tree from its entry point. Click a box, read what it does.', 'linear-gradient(160deg,#052e16,#15803d)'), ['See the live demo', 'https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html']]
       ] },
-    { id: 'apps', name: 'Apps', sub: 'Everyday life and small business', pic: '<i style="background:#0f766e">📒</i>',
+    { id: 'ext', name: 'Extensions', sub: 'Small Chrome helpers', pic: '<i style="background:#334155">🧩</i>',
       slides: [
-        [txt('📒', 'Apna Khata', 'Expenses and udhaar, kept on your phone. Who owes whom, finally settled.', 'linear-gradient(160deg,#042f2e,#0f766e)'), ['Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
-        [txt('🪺', 'Nearby Nest', 'Phone and PC share files over your own Wi-Fi. No cloud in between.', 'linear-gradient(160deg,#172554,#2563eb)'), ['Download', 'https://github.com/ikramarshad/Nearby_Nest/releases/latest']],
-        [txt('🎱', 'Frame Pro', 'Tables, timers, bills and staff. A whole snooker club, run from one counter.', 'linear-gradient(160deg,#052e16,#166534)'), ['App page', '/frame-pro/']]
-      ] },
-    { id: 'ext', name: 'Extensions', sub: 'Small Chrome helpers', pic: '<i style="background:#334155">🛡️</i>',
-      slides: [
-        [txt('🛡️', 'Site Guard · Click Guard · API Call Logger', 'Block risky page tricks, get warned before deceptive clicks, and record a page\'s API calls. All free.', 'linear-gradient(160deg,#0f172a,#334155)'), ['See them on GitHub', 'https://github.com/ikramarshad?tab=repositories']]
+        [txt('🧩', 'Site Guard · Click Guard · API Call Logger', 'Block risky page tricks, get warned before deceptive clicks, and record a page\'s API calls. All free.', 'linear-gradient(160deg,#0f172a,#334155)'), ['See them on GitHub', 'https://github.com/ikramarshad?tab=repositories']]
       ] },
     { id: 'sponsor', name: 'Sponsor', sub: 'GitHub Sponsors', pic: '<i style="background:#db61a2">💖</i>',
       slides: [
@@ -209,7 +209,7 @@
     try { localStorage.setItem('ikram-stories-theme', t); } catch (e) {}
   });
 
-  // Open a story from the address, e.g. /portfolio/stories/#starden
+  // Open a story from the address, e.g. /portfolio/stories/#android
   var h = location.hash.slice(1);
   if (byId[h]) show(h);
 })();

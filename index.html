@@ -38,7 +38,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/news.css?v=2026-12-26c">
+<link rel="stylesheet" href="css/news.css?v=2026-12-26d">
 </head>
 <body>
 <div class="paper">
@@ -59,15 +59,16 @@
       </aside>
       <aside class="ear right" aria-label="Top story">
         <b>Top story</b>
-        <a href="#front">Starden is out free for Linux</a>
+        <a href="#linux">Starden is out free for Linux</a>
       </aside>
       <h1>The Ikram Times</h1>
       <p class="motto">“All the apps fit to print.” Private, offline software, written and printed by Ikram Arshad.</p>
     </div>
     <nav class="strap sections" aria-label="Sections">
-      <a href="#front">Front page</a>
-      <a href="#tools">Tools</a>
-      <a href="#apps">Apps</a>
+      <a href="#android">Android</a>
+      <a href="#windows">Windows</a>
+      <a href="#linux">Linux</a>
+      <a href="#tools">AI Skills</a>
       <a href="#classifieds">Extensions</a>
       <a href="#films">Films</a>
       <a href="#sponsor">Sponsor</a>
@@ -89,66 +90,108 @@
   </header>
 
   <main>
-    <!-- ================= FRONT PAGE: the big three ================= -->
-    <section class="front" id="front" aria-label="Front page">
+    <!-- ================= ANDROID DESK ================= -->
+    <section class="desk" id="android" aria-labelledby="android-h">
+      <h2 class="band-h" id="android-h"><span>Android</span> Apps for your phone</h2>
+      <div class="desk-grid">
+        <article class="col lead">
+          <p class="kick">Exclusive · Privacy</p>
+          <h2>New vault “Starden” locks your photos in one file</h2>
+          <p class="byline">By our technology desk · Android</p>
+          <figure class="photos">
+            <a href="/starden/"><img src="/starden/assets/screen-1.webp" width="360" height="780" alt="Starden's vault screen with folders, files and photos"></a>
+            <a href="/starden/"><img src="/starden/assets/screen-3.webp" width="360" height="780" alt="Starden's password screen with three password fields and its own keyboard"></a>
+            <figcaption>Above: the vault and its password screen. Up to three passwords are checked together, so nobody learns which one was wrong.</figcaption>
+          </figure>
+          <div class="cols2">
+            <p class="drop">A new app keeps photos, videos and documents inside a single encrypted file. Starden asks for one, two or three passwords, typed on its own keyboard so the phone's keyboard app never sees them.</p>
+            <p>The app has no permission to use the internet at all, and asks for no account. On Android it is in closed testing on Google Play. Windows and Linux editions are reported on their own desks below.</p>
+          </div>
+          <p class="actions"><a class="btn" href="/starden/">Visit the app page</a></p>
+        </article>
+        <article class="col">
+          <p class="kick">Money</p>
+          <h3>Apna Khata settles who owes whom</h3>
+          <p>Expenses and udhaar, kept on your phone, not on someone's server.</p>
+          <p class="actions"><a class="stamp" href="https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata">Google Play</a><a class="small" href="/apna-khata/">App page</a></p>
+        </article>
+        <article class="col">
+          <p class="kick">Sharing</p>
+          <h3>Nearby Nest moves files with no cloud</h3>
+          <p>Phone and PC share files over your own Wi-Fi. The Windows half is on the Windows desk.</p>
+          <p class="actions"><a class="stamp" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download</a><a class="small" href="/nearby-nest/">App page</a></p>
+        </article>
+      </div>
+    </section>
 
-      <article class="col lead">
-        <p class="kick">Exclusive · Privacy</p>
-        <h2>New vault “Starden” locks your photos in one file</h2>
-        <p class="byline">By our technology desk · Android, Windows and Linux</p>
-        <figure class="photos">
-          <a href="/starden/"><img src="/starden/assets/screen-1.webp" width="360" height="780" alt="Starden's vault screen with folders, files and photos"></a>
-          <a href="/starden/"><img src="/starden/assets/screen-3.webp" width="360" height="780" alt="Starden's password screen with three password fields and its own keyboard"></a>
-          <figcaption>Above: the vault and its password screen. Up to three passwords are checked together, so nobody learns which one was wrong.</figcaption>
-        </figure>
-        <div class="cols2">
-          <p class="drop">A new app keeps photos, videos and documents inside a single encrypted file. Starden asks for one, two or three passwords, typed on its own keyboard so the phone's keyboard app never sees them.</p>
-          <p>The app has no permission to use the internet at all, and asks for no account. A free version for Linux is already out. On Android it is in closed testing on Google Play, and the Windows version is in review at the Microsoft Store.</p>
-          <p class="jump">Continued on <a href="/starden/">the Starden page →</a></p>
-        </div>
-        <p class="actions">
-          <a class="btn" href="/starden/">Visit the app page</a>
-          <a class="btn ghost" href="https://github.com/ikramarshad/starden-linux#which-download">Free for Linux</a>
-        </p>
-      </article>
+    <!-- ================= WINDOWS DESK ================= -->
+    <section class="desk" id="windows" aria-labelledby="windows-h">
+      <h2 class="band-h" id="windows-h"><span>Windows</span> Software for your PC</h2>
+      <div class="desk-grid">
+        <article class="col lead">
+          <p class="kick">Video</p>
+          <h2>Editor writes subtitles in 100 languages</h2>
+          <p class="byline">By our arts desk · Windows · free</p>
+          <div class="split">
+            <figure class="still"><img src="assets/news/video-editor.jpg" width="600" height="597" loading="lazy" alt="A reel frame from Video Editor with the caption CAN DO BOTH lit word by word"></figure>
+            <div>
+              <p class="drop">Video Editor turns speech into subtitles, Roman Urdu included, lights reel captions word by word and turns loud music down under the voice. Everything runs on the PC, offline.</p>
+              <p class="actions"><a class="btn" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a><a class="small" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a><a class="small" href="https://github.com/ikramarshad/video_editor">Source code</a></p>
+            </div>
+          </div>
+        </article>
+        <article class="col">
+          <p class="kick">Privacy</p>
+          <h3>Starden for Windows awaits the Microsoft Store</h3>
+          <p>The same encrypted vault, on the PC. The Windows edition is in review at the Microsoft Store and is not on sale yet.</p>
+          <p class="actions"><a class="small" href="/starden/">Read more</a></p>
+        </article>
+        <article class="col">
+          <p class="kick">Business</p>
+          <h3>Frame Pro runs a snooker club</h3>
+          <p>Tables, timers, bills and staff, from one counter.</p>
+          <p class="actions"><a class="small" href="/frame-pro/">App page</a></p>
+          <p class="kick sub">Sharing</p>
+          <h3 class="h4">Nearby Nest for Windows</h3>
+          <p>The PC half of the Wi-Fi file share.</p>
+          <p class="actions"><a class="small" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download</a></p>
+        </article>
+      </div>
+    </section>
 
-      <article class="col">
-        <p class="kick">Video</p>
-        <h3>Editor writes subtitles in 100 languages</h3>
-        <figure class="still">
-          <img src="assets/news/video-editor.jpg" width="600" height="597" loading="lazy" alt="A reel frame from Video Editor with the caption CAN DO BOTH lit word by word">
-        </figure>
-        <p>Video Editor turns speech into subtitles, Roman Urdu included, lights reel captions word by word and turns loud music down under the voice. Everything runs on the PC, offline. Free for Windows.</p>
-        <p class="actions">
-          <a class="stamp" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a>
-          <a class="small" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a>
-          <a class="small" href="https://github.com/ikramarshad/video_editor">Source code</a>
-        </p>
-      </article>
-
-      <article class="col">
-        <p class="kick">Linux</p>
-        <h3>“Doctor” fixes errors without internet</h3>
-        <pre class="term" aria-label="Example of Linux Doctor in a terminal">$ ldoc "Unable to locate package neofetch"
+    <!-- ================= LINUX DESK ================= -->
+    <section class="desk" id="linux" aria-labelledby="linux-h">
+      <h2 class="band-h" id="linux-h"><span>Linux</span> Tools for the terminal and the desktop</h2>
+      <div class="desk-grid two-up">
+        <article class="col lead">
+          <p class="kick">Linux</p>
+          <h2>“Doctor” fixes errors without internet</h2>
+          <p class="byline">By our systems desk · 27 distributions</p>
+          <pre class="term" aria-label="Example of Linux Doctor in a terminal">$ ldoc "Unable to locate package neofetch"
 <b>Why it happens</b>
   The package list is old.
 <b>How to fix it</b>
   $ sudo apt update</pre>
-        <p>Paste an error, get the reason and the fix, for 27 Linux distributions. No internet, no AI model, no account.</p>
-        <p class="actions">
-          <a class="stamp" href="https://github.com/ikramarshad/linux_doctor">Get it on GitHub</a>
-        </p>
-      </article>
+          <p>Paste an error, get the reason and the fix for your exact distribution. No internet, no AI model, no account.</p>
+          <p class="actions"><a class="btn" href="https://github.com/ikramarshad/linux_doctor">Get it on GitHub</a></p>
+        </article>
+        <article class="col">
+          <p class="kick">Out now · Free</p>
+          <h2 class="h2s">Starden for Linux is out, and it is free</h2>
+          <p class="drop">The encrypted vault already runs on Linux, free of charge. It comes as .rpm, .deb and .tar.gz, with Red Hat 9 and newer as the main target, in a full version with its own Java, a light one that uses the system's Java, and a command-line one.</p>
+          <p class="actions"><a class="btn" href="https://github.com/ikramarshad/starden-linux#which-download">Download for Linux</a><a class="small" href="/starden/">App page</a></p>
+        </article>
+      </div>
     </section>
 
-    <!-- ================= TOOLS ================= -->
-    <section class="band" id="tools" aria-labelledby="tools-h">
-      <h2 class="band-h" id="tools-h"><span>Tools</span> Free Agent Skills for developers</h2>
+    <!-- ================= AI SKILLS ================= -->
+    <section class="desk" id="tools" aria-labelledby="tools-h">
+      <h2 class="band-h" id="tools-h"><span>AI Skills</span> Free Agent Skills for developers</h2>
       <div class="two">
         <article>
           <p class="kick">Security</p>
           <h3>codeshield sets traps for scrapers</h3>
-          <p>Honeypots, decoy tarpits that waste a bot's time, rate limits and an owner key, for apps you own. It shows a menu and adds only what you pick.</p>
+          <p>Honeypots, decoy tarpits that waste a bot's time, rate limits and an owner key, for apps you own. It shows a menu and adds only what you pick. Listed free on Agensi.</p>
           <p class="actions"><a class="small" href="https://github.com/ikramarshad/codeshield">Get it on GitHub →</a></p>
         </article>
         <article>
@@ -162,42 +205,10 @@
         </article>
       </div>
     </section>
-
-    <!-- ================= APPS ================= -->
-    <section class="band" id="apps" aria-labelledby="apps-h">
-      <h2 class="band-h" id="apps-h"><span>Apps</span> For everyday life and small business</h2>
-      <div class="three">
-        <article>
-          <p class="kick">Android</p>
-          <h3>Apna Khata</h3>
-          <p>Expenses and udhaar, kept on your phone. Who owes whom, finally settled.</p>
-          <p class="actions">
-            <a class="small" href="https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata">Google Play</a>
-            <a class="small" href="/apna-khata/">App page</a>
-          </p>
-        </article>
-        <article>
-          <p class="kick">Android + Windows</p>
-          <h3>Nearby Nest</h3>
-          <p>Share files between a phone and a PC over your own Wi-Fi. No cloud in between.</p>
-          <p class="actions">
-            <a class="small" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download</a>
-            <a class="small" href="/nearby-nest/">App page</a>
-          </p>
-        </article>
-        <article>
-          <p class="kick">Windows</p>
-          <h3>Frame Pro</h3>
-          <p>Tables, timers, bills and staff. A whole snooker club, run from one counter.</p>
-          <p class="actions"><a class="small" href="/frame-pro/">App page</a></p>
-        </article>
-      </div>
-    </section>
-
     <!-- ================= LOWER FOLD ================= -->
     <section class="lower">
       <div class="col" id="classifieds">
-        <h2 class="band-h small-h"><span>Classifieds</span></h2>
+        <h2 class="band-h small-h"><span>Extensions</span></h2>
         <p class="note">Small browser extensions. All free, all for Chrome.</p>
         <dl class="ads">
           <dt><a href="https://github.com/ikramarshad/site-guard">Site Guard</a></dt>
@@ -243,6 +254,6 @@
     <p>Printed on GitHub Pages · <a href="stories/">Phone edition: Stories</a> · <a href="cinema/">Yesterday's edition: the cinema version</a> · <a href="https://github.com/ikramarshad/portfolio">Source of this paper</a></p>
   </footer>
 </div>
-<script src="js/news.js?v=2026-12-26c"></script>
+<script src="js/news.js?v=2026-12-26d"></script>
 </body>
 </html>
