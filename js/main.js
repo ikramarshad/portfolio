@@ -196,6 +196,116 @@
   const on = (el) => el && el.classList.add('on');
 
   const TRAILERS = {
+    starden: {
+      title: 'Starden · Official trailer',
+      links: [
+        ['Visit the app page', '/starden/', true],
+        ['Free for Linux', 'https://github.com/ikramarshad/starden-linux#which-download'],
+      ],
+      duration: 8500,
+      build(s) {
+        const files = ['🖼️', '🎞️', '📄', '🎵'];
+        s.append(h(`<div class="sc gx gx-vault">
+          ${files.map((f, i) => `<span class="vfly" data-fly style="left:${8 + i * 6}%;top:${20 + i * 15}%">${f}</span>`).join('')}
+          <div class="vphone"><small style="color:#e8ecf2">My vault</small>
+            <div class="pw" data-k="p1">Password 1</div><div class="pw" data-k="p2">Password 2</div><div class="pw" data-k="p3">Password 3</div>
+            <div class="open">Open</div><div class="lock" data-k="lock">🔒</div></div>
+          <div class="side"><h3>One file. Your passwords.</h3><p>Photos, videos and files in one encrypted vault. No internet permission, no account.</p></div>
+        </div>`));
+        const fill = (el) => { el.classList.add('on'); el.textContent = '••••••••'; };
+        return [
+          [0, null, 'Your private photos. Your passwords.'],
+          [900, (k) => { k.flies.forEach((f) => { f.style.left = '38%'; f.style.top = '45%'; f.style.opacity = '0'; }); on(k.lock); }, 'Everything goes into one locked file.'],
+          [3300, (k) => { k.lock.classList.remove('on'); fill(k.p1); }, 'One, two or three passwords…'],
+          [4300, (k) => { fill(k.p2); fill(k.p3); }, '…typed on its own keyboard.'],
+          [6300, null, 'Starden. Android, Windows and free on Linux.'],
+        ];
+      },
+    },
+    videoeditor: {
+      title: 'Video Editor · Official trailer',
+      links: [
+        ['Download for Windows', 'https://github.com/ikramarshad/video_editor/releases/latest', true],
+        ['Source code', 'https://github.com/ikramarshad/video_editor'],
+      ],
+      duration: 8500,
+      build(s) {
+        s.append(h(`<div class="sc gx gx-ve">
+          <div class="vid"><div class="cap" data-k="cap"></div><div class="bars">${Array.from({ length: 18 }, () => '<i data-row style="height:90%"></i>').join('')}</div></div>
+          <div class="side"><h3>It hears. It writes.</h3><p>Subtitles from speech in about 100 languages, reel captions word by word, and the music made quieter. All offline.</p></div>
+        </div>`));
+        const words = ['AAP', 'KAISE', 'HAIN?'];
+        const say = (k, n) => { k.cap.innerHTML = words.map((w, i) => (i === n ? `<b>${w}</b>` : w)).join(' '); };
+        return [
+          [0, (k) => say(k, 0), 'You talk. It listens.'],
+          [1000, (k) => say(k, 1), null],
+          [2000, (k) => say(k, 2), 'Captions light up word by word. Roman Urdu too.'],
+          [3800, (k) => k.rows.forEach((b, i) => { if (i % 2) b.style.height = '25%'; }), 'Music too loud? Turn it down. Keep the voice.'],
+          [6400, null, 'Video Editor. Free for Windows.'],
+        ];
+      },
+    },
+    linuxdoctor: {
+      title: 'Linux Doctor · Official trailer',
+      links: [['Get it on GitHub', 'https://github.com/ikramarshad/linux_doctor', true]],
+      duration: 8500,
+      build(s) {
+        s.append(h(`<div class="sc gx gx-term"><pre data-k="term"></pre></div>`));
+        const L = [
+          '<span class="y">$ ldoc "E: Unable to locate package neofetch"</span>',
+          '<span class="c">Why it happens</span>\n  The package list is old, or it lives in "universe".',
+          '<span class="c">How to fix it</span>\n  <span class="g">$ sudo apt update</span>\n  <span class="g">$ sudo add-apt-repository universe</span>',
+          '\n<span class="y">$ ldoc explain "sudo yum remove python"</span>\n  <span class="r">DANGER:</span> removes a core package. yum itself breaks.',
+        ];
+        const add = (k, i) => { k.term.innerHTML += (i ? '\n' : '') + L[i]; };
+        return [
+          [0, (k) => add(k, 0), 'An error you have never seen.'],
+          [1400, (k) => add(k, 1), 'Linux Doctor says why…'],
+          [2900, (k) => add(k, 2), '…and how to fix it, for your distro.'],
+          [4700, (k) => add(k, 3), 'It warns you before you break something.'],
+          [6600, null, 'Linux Doctor. Offline. 27 distros. Free.'],
+        ];
+      },
+    },
+    codeshield: {
+      title: 'codeshield · Official trailer',
+      links: [['Get it on GitHub', 'https://github.com/ikramarshad/codeshield', true]],
+      duration: 8000,
+      build(s) {
+        s.append(h(`<div class="sc gx gx-shield">
+          <span class="bot" data-k="bot">🤖</span>
+          <div class="site"><b>Your app</b><div class="line" style="width:70%;height:.5em;background:#ddd;margin:.6em 0"></div><div class="line" style="width:50%;height:.5em;background:#ddd"></div>
+            <span class="hp" data-k="hp">hidden trap</span>
+            <div class="tar" data-k="tar">GET /api/admin/keys → 200 · 48 MB of fake "secrets", streamed slowly…</div></div>
+          <div class="side"><h3>Bots welcome.</h3><p>Honeypots and decoy tarpits waste a scraper's time. You keep full access with your owner key.</p></div>
+        </div>`));
+        return [
+          [0, null, 'A scraper comes for your app.'],
+          [1200, (k) => { on(k.hp); k.bot.style.left = '44%'; k.bot.style.top = '62%'; }, 'It grabs a link no human can see.'],
+          [3400, (k) => on(k.tar), 'Now it gets fake data. Slowly. Lots of it.'],
+          [5800, null, 'codeshield. Data not included.'],
+        ];
+      },
+    },
+    codetree: {
+      title: 'Code Tree Explorer · Official trailer',
+      links: [
+        ['Watch the live demo', 'https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html', true],
+        ['Get it on GitHub', 'https://github.com/ikramarshad/code-tree-explorer'],
+      ],
+      duration: 8000,
+      build(s) {
+        const nodes = [['main()', 4, 44, 'root'], ['loadRules()', 36, 18], ['watchPage()', 36, 44], ['askUser()', 36, 70], ['block()', 70, 34], ['remember()', 70, 60]];
+        s.append(h(`<div class="sc gx gx-tree"><div class="tr">${nodes.map((n) => `<span class="nd ${n[3] || ''}" data-row style="left:${n[1]}%;top:${n[2]}%">${n[0]}</span>`).join('')}</div>
+          <div class="side"><h3>Where does it start?</h3><p>Any codebase as a tree, from the entry point, with every function explained in plain words.</p></div></div>`));
+        return [
+          [0, (k) => on(k.rows[0]), 'A new codebase. Where does it start?'],
+          [1300, (k) => k.rows.slice(1, 4).forEach(on), 'Here. And this is what it calls…'],
+          [3000, (k) => k.rows.slice(4).forEach(on), '…in order, branch by branch.'],
+          [5600, null, 'Code Tree Explorer. One offline HTML file.'],
+        ];
+      },
+    },
     siteguard: {
       title: 'Site Guard · Official trailer',
       links: [
@@ -286,7 +396,7 @@
             <div class="nn-prog fx-in" data-k="prog">Receiving 14 files · 2.4 GB<div class="track"><div class="fill"></div></div><small>87 MB/s · Same Wi-Fi · No internet</small>
               <div class="verified" data-k="ok">✓ Every file verified (SHA-256 exact copy)</div></div>
           </div>
-          ${['📄', '🖼️', '🎬', '📁', '🎵'].map((e) => `<span class="fly" data-fly>${e}</span>`).join('')}
+          ${['📄', '🖼️', '🎬', '📁', '🎵'].map((e) => `<span class="vfly" data-fly>${e}</span>`).join('')}
         </div>`));
         return [
           [0, null, 'Same Wi-Fi. No cloud. No cables.'],
