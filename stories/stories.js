@@ -32,7 +32,7 @@
         [txt('🩺', 'Linux Doctor: paste an error.', 'Get why it happens and how to fix it, for your exact distro. 27 distros.', 'linear-gradient(160deg,#052e16,#16a34a)'), ['Get it on GitHub', LD]],
         [img('../assets/os/linux-doctor.jpg', 'contain', '#1e1e2e'), ['Get it on GitHub', LD]],
         [txt('📴', 'No internet. No AI model.', 'Everything Linux Doctor knows is inside. Works on a server with no network.', 'linear-gradient(160deg,#111827,#374151)'), ['Get it on GitHub', LD]],
-        [txt('🐧', 'Starden for Linux: free, out now', '.rpm, .deb and .tar.gz. Red Hat 9 and newer first.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Download for Linux', 'https://github.com/ikramarshad/starden-linux#which-download']]
+        [txt('🐧', 'Starden for Linux 1.0.2: free', 'New: cut, copy, paste, move and rename files inside the vault. .rpm, .deb and .tar.gz.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Download for Linux', 'https://github.com/ikramarshad/starden-linux#which-download']]
       ] },
     { id: 'skills', name: 'AI Skills', sub: 'Free, for developers', pic: '<i style="background:#7c2d12">🧠</i>',
       slides: [
