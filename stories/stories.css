@@ -187,3 +187,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .body p { font-size: 15.5px; }
 .tile b { font-size: 15px; }
 .tile small { font-size: 13px; }
+.ac-icon.emo { display: grid; place-items: center; font-size: 32px; }
+.ac-gallery img.wide { width: 88%; }
+.ac-gallery:has(img:only-child) img.wide { width: 100%; }
+.ac-hero { margin: 14px 0 2px; border-radius: 16px; padding: 22px 18px; color: #fff; display: flex; align-items: center; gap: 14px; min-height: 120px; }
+.ac-hero span { font-size: 52px; line-height: 1; }
+.ac-hero p { margin: 0; font-size: 19px; font-weight: 800; line-height: 1.25; }
+.ac-btns.one { grid-template-columns: 1fr; }
+.see-also { margin: -4px 14px 12px; font-size: 14px; color: var(--ink-2); }

@@ -15,7 +15,7 @@
         [img('/starden/assets/shot-1.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
         [img('/starden/assets/shot-3.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
         [img('/starden/assets/shot-4.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
-        [txt('🧪', 'Starden: closed testing', 'The Android app is in closed testing on Google Play.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Visit the page', '/starden/']],
+        [txt('🧪', 'Starden: closed testing', 'Version 1.3 is live for testers on Google Play, with cut, copy, paste and move inside the vault.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Visit the page', '/starden/']],
         [txt('📒', 'Apna Khata', 'Expenses and udhaar, kept on your phone. Who owes whom, finally settled.', 'linear-gradient(160deg,#042f2e,#0f766e)'), ['Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
         [img('/img/app/home.webp', 'contain', '#f3ecdf'), ['Get it on Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
         [img('/img/app/ali.webp', 'contain', '#f3ecdf'), ['Get it on Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
