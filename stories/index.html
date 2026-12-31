@@ -15,7 +15,7 @@
     document.documentElement.dataset.theme = t;
   })();
 </script>
-<link rel="stylesheet" href="stories.css?v=2027-01-01">
+<link rel="stylesheet" href="stories.css?v=2027-01-01b">
 </head>
 <body>
 <div class="app">
@@ -58,33 +58,30 @@
 
   <!-- ===== Feed ===== -->
   <main class="feed">
-
     <h2 class="section" id="android">📱 Android</h2>
-
     <article class="app-card" style="--accent:#2fd39a;--accent-ink:#06281c">
       <header class="ac-head">
         <img class="ac-icon dark" src="/starden/assets/logo.svg" width="64" height="64" alt="">
         <div><h3>Starden</h3><p>Encrypted vault for photos, videos and files</p></div>
       </header>
-      <p class="ac-status"><span class="dot"></span>Closed testing on Google Play · testers on 1.2, 1.3 in review</p>
+      <p class="ac-status"><span class="dot"></span>Closed testing on Google Play · version 1.3 live for testers</p>
       <div class="ac-gallery" tabindex="0" aria-label="Starden screenshots, swipe sideways">
-        <img src="/starden/assets/shot-1.webp" width="540" height="960" loading="lazy" alt="An open vault">
-        <img src="/starden/assets/shot-3.webp" width="540" height="960" loading="lazy" alt="Three passwords on one screen">
-        <img src="/starden/assets/shot-4.webp" width="540" height="960" loading="lazy" alt="Photos, videos and PDFs inside">
-        <img src="/starden/assets/shot-7.webp" width="540" height="960" loading="lazy" alt="Works offline">
+        <img src="/starden/assets/shot-1.webp" loading="lazy" alt="An open vault">
+        <img src="/starden/assets/shot-3.webp" loading="lazy" alt="Three passwords on one screen">
+        <img src="/starden/assets/shot-4.webp" loading="lazy" alt="Photos, videos and PDFs inside">
+        <img src="/starden/assets/shot-7.webp" loading="lazy" alt="Works offline">
       </div>
       <ul class="ac-points">
         <li><b>🔒 One locked file</b> Photos, videos and documents in a single encrypted vault.</li>
         <li><b>🔑 Up to 3 passwords</b> Typed on its own keyboard, so the phone's keyboard never sees them.</li>
+        <li><b>✂️ New in 1.3</b> Cut, copy, paste, move, rename and file info inside the vault.</li>
         <li><b>📴 No internet permission</b> No account, no ads, no tracking.</li>
-        <li><b>💻 Same vault everywhere</b> Also on Windows (Microsoft Store) and Linux (free).</li>
       </ul>
       <div class="ac-btns">
         <a class="ac-btn main" href="/starden/">Visit the Starden page</a>
         <button class="ac-btn" type="button" data-story="android">▶ Watch story</button>
       </div>
     </article>
-
     <article class="app-card" style="--accent:#c0392b;--accent-ink:#fff">
       <header class="ac-head">
         <img class="ac-icon" src="/img/ak-icon-v2.png" width="64" height="64" alt="">
@@ -92,10 +89,10 @@
       </header>
       <p class="ac-status live"><span class="dot"></span>Free on Google Play</p>
       <div class="ac-gallery" tabindex="0" aria-label="Apna Khata screenshots, swipe sideways">
-        <img src="/img/app/home.webp" width="540" height="1171" loading="lazy" alt="Home screen with totals and recent entries">
-        <img src="/img/app/ali.webp" width="540" height="1171" loading="lazy" alt="A person's ledger: Ali bhai se Rs 5,000 lene hain">
-        <img src="/img/app/report.webp" width="540" height="1171" loading="lazy" alt="Monthly report with income and expenses">
-        <img src="/img/app/dark.webp" width="540" height="1171" loading="lazy" alt="Home screen in dark mode">
+        <img src="/img/app/home.webp" loading="lazy" alt="Home screen with totals and recent entries">
+        <img src="/img/app/ali.webp" loading="lazy" alt="A person's ledger">
+        <img src="/img/app/report.webp" loading="lazy" alt="Monthly report">
+        <img src="/img/app/dark.webp" loading="lazy" alt="Dark mode">
       </div>
       <ul class="ac-points">
         <li><b>📒 Har paisa likha hua</b> Kharcha, aamdani, cash aur bank, sab ek jagah.</li>
@@ -108,55 +105,201 @@
         <a class="ac-btn" href="/apna-khata/">App page</a>
       </div>
     </article>
-
-    <div class="grid">
-      <a class="tile wide" href="/nearby-nest/"><i style="background:#1d4ed8">🪺</i><b>Nearby Nest</b><small>Phone and PC share files over your own Wi-Fi</small></a>
-    </div>
+    <article class="app-card" id="nearby" style="--accent:#2563eb;--accent-ink:#fff">
+      <header class="ac-head">
+        <img class="ac-icon" src="/nearby-nest/assets/icon.png" width="64" height="64" alt="">
+        <div><h3>Nearby Nest</h3><p>Phone ↔ PC file sharing over your own Wi-Fi</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Android + Windows · free download</p>
+      <div class="ac-gallery" tabindex="0" aria-label="Nearby Nest screenshots, swipe sideways">
+        <img src="/nearby-nest/assets/android.webp" loading="lazy" alt="Nearby Nest on Android">
+        <img class="wide" src="/nearby-nest/assets/windows.webp" loading="lazy" alt="Nearby Nest on Windows">
+      </div>
+      <ul class="ac-points">
+        <li><b>📶 Same Wi-Fi, no cables</b> Send files, folders and text between phone and PC.</li>
+        <li><b>🔐 Pair once with a PIN</b> The connection is encrypted.</li>
+        <li><b>☁️ No cloud, no account</b> Files go straight from one device to the other.</li>
+      </ul>
+      <div class="ac-btns">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest">Download</a>
+        <a class="ac-btn" href="/nearby-nest/">App page</a>
+      </div>
+    </article>
 
     <h2 class="section" id="windows">🪟 Windows</h2>
-    <article class="post">
-      <header><img class="pfp" src="../assets/os/video-editor-icon.png" alt=""><div><b>Video Editor</b><small>Windows · free</small></div><span class="tag">Main app</span></header>
-      <button class="media square" type="button" data-story="windows" aria-label="Watch the Windows story">
-        <img src="../assets/news/video-editor.jpg" width="600" height="597" loading="lazy" alt="A reel frame with the caption CAN DO BOTH lit word by word">
-      </button>
-      <div class="body">
-        <p><b>Video Editor</b> turns speech into subtitles in 100 languages, Roman Urdu included, lights reel captions word by word and turns loud music down. All offline.</p>
-        <p class="acts"><a class="btn primary" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a><a class="btn" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a></p>
+    <article class="app-card" style="--accent:#7c3aed;--accent-ink:#fff">
+      <header class="ac-head">
+        <img class="ac-icon" src="../assets/os/video-editor-icon.png" width="64" height="64" alt="">
+        <div><h3>Video Editor</h3><p>Subtitles, reel captions and quieter music</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free for Windows</p>
+      <div class="ac-gallery" tabindex="0" aria-label="Video Editor screenshots, swipe sideways">
+        <img class="wide" src="../assets/news/video-editor.jpg" loading="lazy" alt="A reel frame with word-by-word captions">
+      </div>
+      <ul class="ac-points">
+        <li><b>🎙️ Speech to subtitles</b> In 100 languages, Roman Urdu included.</li>
+        <li><b>✨ Reel captions</b> Words light up one by one, ready for Reels and Shorts.</li>
+        <li><b>🎵 Music down, voice up</b> Loud background music is turned down under the voice.</li>
+        <li><b>📴 Offline</b> Everything runs on your PC.</li>
+      </ul>
+      <div class="ac-btns">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/video_editor/releases/latest">Download free</a>
+        <a class="ac-btn" href="https://youtu.be/bbHNT2aQ08Y">Watch the guide</a>
       </div>
     </article>
-    <div class="grid">
-      <a class="tile" href="https://apps.microsoft.com/detail/9N957ZTK6V6D"><img class="ti" src="/starden/assets/logo.svg" alt=""><b>Starden for Windows</b><small>Out now · Microsoft Store</small></a>
-      <a class="tile" href="/frame-pro/"><i style="background:#166534">🎱</i><b>Frame Pro</b><small>Snooker club software</small></a>
-      <a class="tile" href="https://github.com/ikramarshad/Nearby_Nest/releases/latest"><i style="background:#1d4ed8">🪺</i><b>Nearby Nest</b><small>The PC half</small></a>
-    </div>
+    <article class="app-card" style="--accent:#2fd39a;--accent-ink:#06281c">
+      <header class="ac-head">
+        <img class="ac-icon dark" src="/starden/assets/logo.svg" width="64" height="64" alt="">
+        <div><h3>Starden for Windows</h3><p>The encrypted vault on your PC</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Out now on the Microsoft Store</p>
+      <div class="ac-hero" style="background:linear-gradient(150deg,#0b1a3a,#1d4ed8)"><span>🔒</span><p>Same vault files as Android and Linux</p></div>
+      <ul class="ac-points">
+        <li><b>🔑 Your own keyboard</b> Type passwords on the PC keyboard; a screen keyboard is one click away.</li>
+        <li><b>💾 You choose where it lives</b> Keep the vault file in any folder.</li>
+        <li><b>📴 No internet permission</b> No account, no tracking.</li>
+      </ul>
+      <div class="ac-btns">
+        <a class="ac-btn main" href="https://apps.microsoft.com/detail/9N957ZTK6V6D">Get it from the Microsoft Store</a>
+        <a class="ac-btn" href="/starden/">Starden page</a>
+      </div>
+    </article>
+    <article class="app-card" style="--accent:#15803d;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#14532d">🎱</span>
+        <div><h3>Frame Pro</h3><p>Software that runs a snooker club</p></div>
+      </header>
+      <p class="ac-status"><span class="dot"></span>In testing · version 1.4.1</p>
+      <div class="ac-gallery" tabindex="0" aria-label="Frame Pro screenshots, swipe sideways">
+        <img class="wide" src="/frame-pro/img/dashboard.webp" loading="lazy" alt="Dashboard">
+        <img class="wide" src="/frame-pro/img/board.webp" loading="lazy" alt="Live table board">
+        <img class="wide" src="/frame-pro/img/reports.webp" loading="lazy" alt="Owner reports">
+        <img class="wide" src="/frame-pro/img/canteen.webp" loading="lazy" alt="Canteen">
+      </div>
+      <ul class="ac-points">
+        <li><b>⏱️ Live table board</b> Timers and bills per table, loser pays.</li>
+        <li><b>🤝 Customer udhaar</b> Who owes the club, kept in one place.</li>
+        <li><b>👥 Staff and reports</b> Shifts, salaries, canteen and owner reports.</li>
+      </ul>
+      <div class="ac-btns one">
+        <a class="ac-btn main" href="/frame-pro/">App page</a>
+      </div>
+    </article>
+    <p class="see-also">Nearby Nest also runs on Windows: <a href="#nearby">see its card above</a>.</p>
 
     <h2 class="section" id="linux">🐧 Linux</h2>
-    <article class="post">
-      <header><span class="pfp emo" style="background:#1e1e2e">🩺</span><div><b>Linux Doctor</b><small>Terminal · 27 distros</small></div><span class="tag">Main app</span></header>
-      <button class="media square dark" type="button" data-story="linux" aria-label="Watch the Linux story">
-        <img src="../assets/os/linux-doctor.jpg" width="900" height="842" loading="lazy" alt="Linux Doctor answering three questions in a terminal">
-      </button>
-      <div class="body">
-        <p><b>Linux Doctor</b> (ldoc): paste an error, get the reason and the fix. No internet, no AI model, no account.</p>
-        <p class="acts"><a class="btn primary" href="https://github.com/ikramarshad/linux_doctor">Get it on GitHub</a></p>
+    <article class="app-card" style="--accent:#16a34a;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#1e1e2e">🩺</span>
+        <div><h3>Linux Doctor</h3><p>Paste an error, get the fix</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free on GitHub · 27 distros</p>
+      <div class="ac-gallery" tabindex="0" aria-label="Linux Doctor screenshots, swipe sideways">
+        <img class="wide" src="../assets/os/linux-doctor.jpg" loading="lazy" alt="Linux Doctor answering questions in a terminal">
+      </div>
+      <ul class="ac-points">
+        <li><b>🧭 Why and how</b> Explains why an error happens and how to fix it on your distro.</li>
+        <li><b>🛑 Danger warnings</b> Says when a command could break the system.</li>
+        <li><b>📴 No internet, no AI model</b> Works on a server with no network.</li>
+      </ul>
+      <div class="ac-btns one">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/linux_doctor">Get it on GitHub</a>
       </div>
     </article>
-    <div class="grid">
-      <a class="tile wide" href="https://github.com/ikramarshad/starden-linux#which-download"><img class="ti" src="/starden/assets/logo.svg" alt=""><b>Starden for Linux 1.0.2 · free</b><small>New: cut, copy, paste inside the vault</small></a>
-    </div>
+    <article class="app-card" style="--accent:#2fd39a;--accent-ink:#06281c">
+      <header class="ac-head">
+        <img class="ac-icon dark" src="/starden/assets/logo.svg" width="64" height="64" alt="">
+        <div><h3>Starden for Linux</h3><p>The encrypted vault, free on Linux</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free · version 1.0.2</p>
+      <div class="ac-hero" style="background:linear-gradient(150deg,#052e16,#16a34a)"><span>🐧</span><p>.rpm · .deb · .tar.gz</p></div>
+      <ul class="ac-points">
+        <li><b>✂️ New in 1.0.2</b> Cut, copy, paste, move and rename files inside the vault.</li>
+        <li><b>🖥️ Three builds</b> Full (own Java), light (system Java) and command line.</li>
+        <li><b>🎯 Red Hat 9 and newer first</b> Also Fedora, Rocky, Alma, Debian and Ubuntu.</li>
+      </ul>
+      <div class="ac-btns">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/starden-linux#which-download">Download for Linux</a>
+        <a class="ac-btn" href="/starden/">Starden page</a>
+      </div>
+    </article>
 
     <h2 class="section" id="tools">🧠 AI Skills</h2>
-    <div class="grid">
-      <a class="tile" href="https://github.com/ikramarshad/codeshield"><i style="background:#7c2d12">🪤</i><b>codeshield</b><small>Traps for scrapers</small></a>
-      <a class="tile" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html"><i style="background:#14532d">🌳</i><b>Code Tree Explorer</b><small>Code as a tree</small></a>
-    </div>
+    <article class="app-card" style="--accent:#ea580c;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#7c2d12">🪤</span>
+        <div><h3>codeshield</h3><p>Agent Skill: traps for scrapers</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free · also listed on Agensi</p>
+      <div class="ac-hero" style="background:linear-gradient(150deg,#431407,#ea580c)"><span>🪤</span><p>Bots welcome. Data not included.</p></div>
+      <ul class="ac-points">
+        <li><b>🍯 Honeypots and tarpits</b> Decoys that waste a bot's time.</li>
+        <li><b>🔑 Owner key</b> You always get through.</li>
+        <li><b>🧩 Pick from a menu</b> It adds only what you choose, to apps you own.</li>
+      </ul>
+      <div class="ac-btns one">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/codeshield">Get it on GitHub</a>
+      </div>
+    </article>
+    <article class="app-card" style="--accent:#15803d;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#14532d">🌳</span>
+        <div><h3>Code Tree Explorer</h3><p>Agent Skill: any codebase as a tree</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free · open source</p>
+      <div class="ac-hero" style="background:linear-gradient(150deg,#052e16,#15803d)"><span>🌳</span><p>Start at the entry point, follow every call</p></div>
+      <ul class="ac-points">
+        <li><b>🔍 Zoom, search, click</b> Every box has a short explanation.</li>
+        <li><b>📄 One offline page</b> Share it like a file.</li>
+      </ul>
+      <div class="ac-btns">
+        <a class="ac-btn main" href="https://ikramarshad.github.io/code-tree-explorer/examples/site-guard/site-guard-code-tree.html">See the live demo</a>
+        <a class="ac-btn" href="https://github.com/ikramarshad/code-tree-explorer">GitHub</a>
+      </div>
+    </article>
 
     <h2 class="section" id="extensions">🧩 Extensions</h2>
-    <div class="grid">
-      <a class="tile mini" href="https://github.com/ikramarshad/site-guard"><i style="background:#0f3d3a">🛡️</i><b>Site Guard</b><small>Chrome</small></a>
-      <a class="tile mini" href="https://github.com/ikramarshad/click-guard"><i style="background:#3b1d5e">🖱️</i><b>Click Guard</b><small>Chrome</small></a>
-      <a class="tile mini" href="https://github.com/ikramarshad/api-call-logger"><i style="background:#5a2508">📡</i><b>API Call Logger</b><small>Chrome</small></a>
-    </div>
+    <article class="app-card" style="--accent:#0f766e;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#0f3d3a">🛡️</span>
+        <div><h3>Site Guard</h3><p>Chrome extension</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free on GitHub</p>
+      <ul class="ac-points">
+        <li><b>⛏️ Blocks miners and keyloggers</b> Also password thieves and sneaky pop-ups.</li>
+        <li><b>🧪 Test page</b> See it work on a harmless test site.</li>
+      </ul>
+      <div class="ac-btns">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/site-guard">GitHub</a>
+        <a class="ac-btn" href="https://ikramarshad.github.io/site-guard-test/">Test page</a>
+      </div>
+    </article>
+    <article class="app-card" style="--accent:#7e22ce;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#3b1d5e">🖱️</span>
+        <div><h3>Click Guard</h3><p>Chrome extension</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free on GitHub</p>
+      <ul class="ac-points">
+        <li><b>🎭 Deceptive clicks</b> Warns when a link says one thing and does another.</li>
+      </ul>
+      <div class="ac-btns one">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/click-guard">GitHub</a>
+      </div>
+    </article>
+    <article class="app-card" style="--accent:#c2410c;--accent-ink:#fff">
+      <header class="ac-head">
+        <span class="ac-icon emo" style="background:#5a2508">📡</span>
+        <div><h3>API Call Logger</h3><p>Chrome extension</p></div>
+      </header>
+      <p class="ac-status live"><span class="dot"></span>Free on GitHub</p>
+      <ul class="ac-points">
+        <li><b>📼 Every request on tape</b> fetch, XHR, GraphQL and WebSocket calls, with exports.</li>
+      </ul>
+      <div class="ac-btns one">
+        <a class="ac-btn main" href="https://github.com/ikramarshad/api-call-logger">GitHub</a>
+      </div>
+    </article>
   </main>
 
   <footer class="foot">
@@ -179,6 +322,6 @@
   </div>
 </div>
 
-<script src="stories.js?v=2027-01-01"></script>
+<script src="stories.js?v=2027-01-01b"></script>
 </body>
 </html>
