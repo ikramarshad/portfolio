@@ -17,6 +17,9 @@
         [img('/starden/assets/shot-4.webp', 'contain', SHOT), ['Starden: visit the page', '/starden/']],
         [txt('🧪', 'Starden: closed testing', 'The Android app is in closed testing on Google Play.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Visit the page', '/starden/']],
         [txt('📒', 'Apna Khata', 'Expenses and udhaar, kept on your phone. Who owes whom, finally settled.', 'linear-gradient(160deg,#042f2e,#0f766e)'), ['Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
+        [img('/img/app/home.webp', 'contain', '#f3ecdf'), ['Get it on Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
+        [img('/img/app/ali.webp', 'contain', '#f3ecdf'), ['Get it on Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
+        [img('/img/app/report.webp', 'contain', '#f3ecdf'), ['Get it on Google Play', 'https://play.google.com/store/apps/details?id=com.ikramarshad.apnakhata']],
         [txt('🪺', 'Nearby Nest', 'Phone and PC share files over your own Wi-Fi. No cloud in between.', 'linear-gradient(160deg,#172554,#2563eb)'), ['Download', 'https://github.com/ikramarshad/Nearby_Nest/releases/latest']]
       ] },
     { id: 'windows', name: 'Windows', sub: 'Software for your PC', pic: '<i style="background:#1e3a8a">🪟</i>',
