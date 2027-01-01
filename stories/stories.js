@@ -24,7 +24,7 @@
       ] },
     { id: 'windows', name: 'Windows', sub: 'Software for your PC', pic: '<i style="background:#1e3a8a">🪟</i>',
       slides: [
-        [txt('🎉', 'Starden is on the Microsoft Store', 'The encrypted vault, now on Windows. Same vault files as Android and Linux.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Get it from the Store', 'https://apps.microsoft.com/detail/9N957ZTK6V6D']],
+        [txt('🎉', 'Starden is on the Microsoft Store', 'Version 1.0.3 is out: cut, copy, paste, move and rename inside the vault. Same vault files as Android and Linux.', 'linear-gradient(160deg,#0b1a3a,#1d4ed8)'), ['Get it from the Store', 'https://apps.microsoft.com/detail/9N957ZTK6V6D']],
         [txt('🎙️', 'Video Editor: speech to subtitles', 'In 100 languages, Roman Urdu included. Runs on your PC, offline. Free.', 'linear-gradient(160deg,#2e1065,#7c3aed)'), ['Download free', VE]],
         [img('../assets/news/video-editor.jpg', 'contain', '#0b0b0f'), ['Download free', VE]],
         [txt('🎵', 'Music down, voice up', 'Video Editor turns loud music down under the voice, so the words come through.', 'linear-gradient(160deg,#4a044e,#c026d3)'), ['Watch the guide', 'https://youtu.be/bbHNT2aQ08Y']],
